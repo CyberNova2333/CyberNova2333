@@ -126,8 +126,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/output/snake-dark.svg">
-    <img alt="GitHub 贡献记录贪吃蛇动画：一条金色小蛇沿贡献格子逐格吞下贡献点" src="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/output/snake-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/refs/heads/output/snake-dark.svg">
+    <img alt="GitHub 贡献记录贪吃蛇动画：一条金色小蛇沿贡献格子逐格吞下贡献点" src="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/refs/heads/output/snake-light.svg" width="100%">
   </picture>
 </p>
 
