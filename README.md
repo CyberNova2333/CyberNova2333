@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="CyberNova：名字以丝线浮线织在平纹底布上，上方一排金色孔位用 8 位 ASCII 编码同一个名字，底部梭子沿纬线往复" src="./assets/banner-light.svg" width="100%">
+  <img alt="CyberNova：名字以丝线浮线织在平纹底布上，上方一排金色孔位用 8 位 ASCII 编码同一个名字，像提花机的纹板" src="./assets/banner-light.svg" width="100%">
 </picture>
 
 <p>
@@ -9,13 +9,12 @@
   <a href="https://weftale.cbnv.me">Weftale&nbsp;织叙</a>
 </p>
 
-做一些边界清楚的工具与框架：Agent 管控与 LLM 网关、跑在自己 Cloudflare 账户里的服务、浏览器端的图形运行时，以及贴近硬件的系统工具。  
-*Tools with clear boundaries, from agent gateways to browser GPUs.*
+做一些边界清楚的工具与框架：Agent 管控与 LLM 网关、跑在自己 Cloudflare 账户里的服务、浏览器端的图形运行时，以及贴近硬件的系统工具。
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
-    <img alt="" src="./assets/divider-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&size=20&duration=3200&pause=1400&center=true&vCenter=true&width=560&height=42&color=E9ECF8&lines=%E5%81%9A%E4%B8%80%E4%BA%9B%E8%BE%B9%E7%95%8C%E6%B8%85%E6%A5%9A%E7%9A%84%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%A1%86%E6%9E%B6%3BAgent+%E7%AE%A1%E6%8E%A7+%C2%B7+LLM+%E7%BD%91%E5%85%B3+%C2%B7+%E8%87%AA%E6%89%98%E7%AE%A1%E8%BE%B9%E7%BC%98%3B%E6%B5%8F%E8%A7%88%E5%99%A8%E5%9B%BE%E5%BD%A2%E8%BF%90%E8%A1%8C%E6%97%B6+%C2%B7+%E8%B4%B4%E8%BF%91%E7%A1%AC%E4%BB%B6%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%B7%A5%E5%85%B7%3BTools+with+clear+boundaries.">
+    <img alt="做一些边界清楚的工具与框架；Agent 管控 · LLM 网关 · 自托管边缘；浏览器图形运行时 · 贴近硬件的系统工具；Tools with clear boundaries." src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&size=20&duration=3200&pause=1400&center=true&vCenter=true&width=560&height=42&color=26317F&lines=%E5%81%9A%E4%B8%80%E4%BA%9B%E8%BE%B9%E7%95%8C%E6%B8%85%E6%A5%9A%E7%9A%84%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%A1%86%E6%9E%B6%3BAgent+%E7%AE%A1%E6%8E%A7+%C2%B7+LLM+%E7%BD%91%E5%85%B3+%C2%B7+%E8%87%AA%E6%89%98%E7%AE%A1%E8%BE%B9%E7%BC%98%3B%E6%B5%8F%E8%A7%88%E5%99%A8%E5%9B%BE%E5%BD%A2%E8%BF%90%E8%A1%8C%E6%97%B6+%C2%B7+%E8%B4%B4%E8%BF%91%E7%A1%AC%E4%BB%B6%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%B7%A5%E5%85%B7%3BTools+with+clear+boundaries.">
   </picture>
 </p>
 
@@ -92,6 +91,28 @@
   <sub><a href="https://mechrevo-linux-control.cbnv.me">项目主页</a></sub>
 </p>
 
+## GitHub 数据
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&title_color=E9ECF8&text_color=E6E9F5&icon_color=F0B43C&bg_color=161C40&border_color=2A3050&card_width=360">
+    <img alt="CyberNova 的 GitHub 统计卡片：Stars、Commits、PR 与贡献项目" src="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&title_color=26317F&text_color=1F2A5C&icon_color=B7790A&bg_color=EDF0F7&border_color=D8DDE8&card_width=360">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&title_color=E9ECF8&text_color=E6E9F5&bg_color=161C40&border_color=2A3050&card_width=340">
+    <img alt="最常用语言卡片：TypeScript、JavaScript、Python、Rust、CSS、Shell" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&title_color=26317F&text_color=1F2A5C&bg_color=EDF0F7&border_color=D8DDE8&card_width=340">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CyberNova2333&background=161C40&border=2A3050&stroke=2A3050&ring=F0B43C&fire=F0B43C&currStreakNum=E6E9F5&sideNums=E6E9F5&currStreakLabel=B8C0DE&sideLabels=9198A1&dates=9198A1">
+    <img alt="GitHub 贡献连续记录卡片：总贡献、当前连续与最长连续天数" src="https://streak-stats.demolab.com?user=CyberNova2333&background=EDF0F7&border=D8DDE8&stroke=D8DDE8&ring=B7790A&fire=B7790A&currStreakNum=1F2A5C&sideNums=1F2A5C&currStreakLabel=26317F&sideLabels=57606A&dates=57606A">
+  </picture>
+</p>
+
+<sub>数据卡片由 <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a> 与 <a href="https://github.com/DenverCoder1/github-readme-streak-stats">github-readme-streak-stats</a> 实时生成。</sub>
+
 ## 技术经纬
 
 <picture>
@@ -100,6 +121,17 @@
 </picture>
 
 像一张织物组织图：竖向的经线是编程语言，横向的纬线是框架、平台与运行时。分隔线以上是精选项目，标记只取自各公开仓库的 README、topics 与语言统计。
+
+## 贡献
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/output/snake-dark.svg">
+    <img alt="GitHub 贡献记录贪吃蛇动画：一条金色小蛇沿贡献格子逐格吞下贡献点" src="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/output/snake-light.svg" width="100%">
+  </picture>
+</p>
+
+<sub>贡献图贪吃蛇由 GitHub Actions 每日从公开贡献记录自动生成。</sub>
 
 ## 其余公开项目
 

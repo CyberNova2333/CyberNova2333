@@ -47,14 +47,6 @@ DESC_SIZE = 12
 DESC_Y0 = 55
 DESC_LH = 18
 META_Y = 123
-RAIL_Y = 138
-SHUTTLE_W = 18
-
-CARD_CSS = """
-.card-shuttle{animation:card-shuttle 7.5s ease-in-out infinite alternate;animation-delay:__DELAY__s}
-@keyframes card-shuttle{from{transform:translateX(0)}to{transform:translateX(__TRAVEL__px)}}
-@media (prefers-reduced-motion: reduce){.card-shuttle{animation:none}}
-"""
 
 
 def fetch_repos() -> dict[str, dict]:
@@ -109,10 +101,6 @@ def char_width(ch: str, size: float) -> float:
     return size
 
 
-def text_width(text: str, size: float) -> float:
-    return sum(char_width(ch, size) for ch in text)
-
-
 def tokenize(text: str) -> list[str]:
     tokens: list[str] = []
     buf = ""
@@ -129,7 +117,7 @@ def tokenize(text: str) -> list[str]:
     return tokens
 
 
-def wrap_text(text: str, size: float, max_width: float, max_lines: int = 2) -> list[str]:
+def wrap_text(text: str, size: float, max_width: float, max_lines: int = 3) -> list[str]:
     text = " ".join(text.split())
     if not text:
         return []
@@ -178,7 +166,7 @@ def normalize(item: dict, title: str) -> dict:
     }
 
 
-def card_svg(theme: str, index: int, data: dict) -> str:
+def card_svg(theme: str, data: dict) -> str:
     t = THEMES[theme]
     esc = lambda s: html.escape(str(s), quote=True)  # noqa: E731
     desc_lines = wrap_text(data["description"], DESC_SIZE, CARD_W - 2 * PAD, max_lines=3)
@@ -187,9 +175,6 @@ def card_svg(theme: str, index: int, data: dict) -> str:
         f'{esc(line)}</text>'
         for i, line in enumerate(desc_lines)
     )
-    travel = CARD_W - 2 * PAD - SHUTTLE_W
-    delay = -(index * 1.15)
-    css = CARD_CSS.replace("__TRAVEL__", str(travel)).replace("__DELAY__", f"{delay:.2f}")
     meta = (
         f'<tspan fill="{t["ink"]}" font-weight="600">{esc(data["language"])}</tspan>'
         f'<tspan> · License </tspan><tspan fill="{t["ink"]}">{esc(data["license"])}</tspan>'
@@ -203,7 +188,6 @@ def card_svg(theme: str, index: int, data: dict) -> str:
         f'<desc id="d">{esc(data["title"])}：{esc(data["description"])} '
         f'语言 {esc(data["language"])}，{esc(data["license"])}，{data["stars"]} stars，'
         f'最近提交 {esc(data["pushed"])}。</desc>',
-        f'<style>{css}</style>',
         f'<rect x="0.5" y="0.5" width="{CARD_W - 1}" height="{CARD_H - 1}" rx="14" '
         f'fill="{t["ground"]}" stroke="{t["rule"]}"/>',
         f'<g font-family="{FONT}">',
@@ -213,11 +197,6 @@ def card_svg(theme: str, index: int, data: dict) -> str:
         f'<circle cx="{PAD + 4}" cy="{META_Y - 3.5}" r="3.5" fill="{t["punch_on"]}"/>',
         f'<text x="{PAD + 13}" y="{META_Y}" font-size="11" fill="{t["muted"]}">{meta}</text>',
         '</g>',
-        f'<path d="M{PAD} {RAIL_Y}H{CARD_W - PAD}" stroke="{t["rule"]}" stroke-width="1"/>',
-        f'<g class="card-shuttle">'
-        f'<rect x="{PAD}" y="{RAIL_Y - 4}" width="{SHUTTLE_W}" height="8" rx="4" fill="{t["punch_on"]}"/>'
-        f'<rect x="{PAD + 4}" y="{RAIL_Y - 2}" width="7" height="1.5" rx=".75" fill="#FFFFFF" opacity=".4"/>'
-        f'</g>',
         '</svg>',
     ]
     return "\n".join(out) + "\n"
@@ -228,13 +207,13 @@ def main() -> int:
     cards_dir = ASSETS / "cards"
     cards_dir.mkdir(parents=True, exist_ok=True)
     changed = 0
-    for index, (repo, title) in enumerate(FEATURED):
+    for repo, title in FEATURED:
         item = repos.get(repo)
         if item is None:
             raise RuntimeError(f"featured repository not found or not public: {OWNER}/{repo}")
         data = normalize(item, title)
         for theme in THEMES:
-            content = card_svg(theme, index, data)
+            content = card_svg(theme, data)
             path = cards_dir / f"{repo}-{theme}.svg"
             old = path.read_text(encoding="utf-8") if path.exists() else None
             if old != content:

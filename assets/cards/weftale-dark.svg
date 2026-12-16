@@ -1,11 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="400" height="150" role="img" aria-labelledby="t d">
 <title id="t">Weftale 织叙</title>
 <desc id="d">Weftale 织叙：用 Cordis 做插件管理的视觉小说（ADV）开发框架，同一套前端代码可以直接在浏览器里跑，也可以用 Tauri 2 打包成桌面或移动端应用。 语言 TypeScript，AGPL-3.0，0 stars，最近提交 2026-12-16。</desc>
-<style>
-.card-shuttle{animation:card-shuttle 7.5s ease-in-out infinite alternate;animation-delay:-0.00s}
-@keyframes card-shuttle{from{transform:translateX(0)}to{transform:translateX(338px)}}
-@media (prefers-reduced-motion: reduce){.card-shuttle{animation:none}}
-</style>
 <rect x="0.5" y="0.5" width="399" height="149" rx="14" fill="#161C40" stroke="#2A3050"/>
 <g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
 <text x="22" y="34" font-size="16.5" font-weight="600" fill="#E9ECF8">Weftale 织叙</text>
@@ -13,6 +8,4 @@
 <circle cx="26" cy="119.5" r="3.5" fill="#F0B43C"/>
 <text x="35" y="123" font-size="11" fill="#9198A1"><tspan fill="#E6E9F5" font-weight="600">TypeScript</tspan><tspan> · License </tspan><tspan fill="#E6E9F5">AGPL-3.0</tspan><tspan> · ★ </tspan><tspan fill="#E6E9F5">0</tspan><tspan> · 更新 </tspan><tspan fill="#E6E9F5">2026-12-16</tspan></text>
 </g>
-<path d="M22 138H378" stroke="#2A3050" stroke-width="1"/>
-<g class="card-shuttle"><rect x="22" y="134" width="18" height="8" rx="4" fill="#F0B43C"/><rect x="26" y="136" width="7" height="1.5" rx=".75" fill="#FFFFFF" opacity=".4"/></g>
 </svg>
