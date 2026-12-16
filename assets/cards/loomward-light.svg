@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="400" height="150" role="img" aria-labelledby="t d">
+<title id="t">LoomWard</title>
+<desc id="d">LoomWard：基于 Cordis 4 微内核与 pnpm monorepo 构建的个人综合 Agent 管控平台，融合 Cloudflare OAuth 2.1 远程中继、原生流式工具拦截、本机逐参人工审批、Docker 沙箱或多目录宿主原生模式、第三方 MCP 聚合、防泄漏护栏及人机决策台账。 语言 JavaScript，AGPL-3.0，0 stars，最近提交 2026-12-14。</desc>
+<style>
+.card-shuttle{animation:card-shuttle 7.5s ease-in-out infinite alternate;animation-delay:-1.15s}
+@keyframes card-shuttle{from{transform:translateX(0)}to{transform:translateX(338px)}}
+@media (prefers-reduced-motion: reduce){.card-shuttle{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="399" height="149" rx="14" fill="#EDF0F7" stroke="#D8DDE8"/>
+<g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<text x="22" y="34" font-size="16.5" font-weight="600" fill="#26317F">LoomWard</text>
+<text x="22" y="55" font-size="12" fill="#1F2A5C">基于 Cordis 4 微内核与 pnpm monorepo 构建的个人综合 Agent</text><text x="22" y="73" font-size="12" fill="#1F2A5C">管控平台，融合 Cloudflare OAuth 2.1 远程中继、原生流式工具</text><text x="22" y="91" font-size="12" fill="#1F2A5C">拦截、本机逐参人工审批、Docker 沙箱或多目录宿主原生模式…</text>
+<circle cx="26" cy="119.5" r="3.5" fill="#B7790A"/>
+<text x="35" y="123" font-size="11" fill="#57606A"><tspan fill="#1F2A5C" font-weight="600">JavaScript</tspan><tspan> · License </tspan><tspan fill="#1F2A5C">AGPL-3.0</tspan><tspan> · ★ </tspan><tspan fill="#1F2A5C">0</tspan><tspan> · 更新 </tspan><tspan fill="#1F2A5C">2026-12-14</tspan></text>
+</g>
+<path d="M22 138H378" stroke="#D8DDE8" stroke-width="1"/>
+<g class="card-shuttle"><rect x="22" y="134" width="18" height="8" rx="4" fill="#B7790A"/><rect x="26" y="136" width="7" height="1.5" rx=".75" fill="#FFFFFF" opacity=".4"/></g>
+</svg>

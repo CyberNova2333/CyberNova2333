@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 26" width="1000" height="26" role="img" aria-labelledby="t d">
+<title id="t">Woven divider</title>
+<desc id="d">A thin woven thread with a gold shuttle travelling along it.</desc>
+<style>
+.thread-shuttle{animation:thread-shuttle 9s ease-in-out infinite alternate}
+@keyframes thread-shuttle{from{transform:translateX(0)}to{transform:translateX(920px)}}
+@media (prefers-reduced-motion: reduce){.thread-shuttle{animation:none}}
+</style>
+<path d="M24 13H976" stroke="#2A3050" stroke-width="1"/>
+<path d="M34 8v10 M66 10v6 M98 8v10 M130 10v6 M162 8v10 M194 10v6 M226 8v10 M258 10v6 M290 8v10 M322 10v6 M354 8v10 M386 10v6 M418 8v10 M450 10v6 M482 8v10 M514 10v6 M546 8v10 M578 10v6 M610 8v10 M642 10v6 M674 8v10 M706 10v6 M738 8v10 M770 10v6 M802 8v10 M834 10v6 M866 8v10 M898 10v6 M930 8v10 M962 10v6" stroke="#2A3050" stroke-width="1.4" stroke-linecap="round"/>
+<g class="thread-shuttle"><rect x="30" y="9" width="20" height="8" rx="4" fill="#F0B43C"/><rect x="34" y="11" width="7" height="1.5" rx=".75" fill="#FFFFFF" opacity=".4"/></g>
+</svg>

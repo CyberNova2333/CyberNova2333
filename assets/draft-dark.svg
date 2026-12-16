@@ -1,6 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 534" width="770" height="534" role="img" aria-labelledby="t d">
 <title id="t">Project and technology draft</title>
 <desc id="d">Rows are public repositories, columns are technologies. Vertical marks are programming languages, horizontal marks are frameworks, platforms and runtimes.</desc>
+<style>
+.scan{animation:draft-scan 11s linear infinite}
+@keyframes draft-scan{0%{transform:translateX(0)}100%{transform:translateX(532.0px)}}
+@media (prefers-reduced-motion: reduce){.scan{animation:none;display:none}}
+</style>
+<defs>
+<clipPath id="plotclip"><rect x="244" y="146" width="442.0" height="378"/></clipPath>
+<linearGradient id="scang" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F0B43C" stop-opacity="0"/><stop offset=".5" stop-color="#F0B43C" stop-opacity=".26"/><stop offset="1" stop-color="#F0B43C" stop-opacity="0"/></linearGradient>
+</defs>
 <g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif" font-size="16">
 <text x="285.0" y="138" transform="rotate(-52 285.0 138)" fill="#B8C0DE">TypeScript</text>
 <text x="315.0" y="138" transform="rotate(-52 315.0 138)" fill="#B8C0DE">JavaScript</text>
@@ -32,4 +41,5 @@
 <path d="M311.0 165.0h0 M371.0 165.0h0 M401.0 165.0h0 M431.0 165.0h0 M509.0 165.0h0 M569.0 165.0h0 M629.0 165.0h0 M659.0 165.0h0 M281.0 195.0h0 M341.0 195.0h0 M371.0 195.0h0 M401.0 195.0h0 M431.0 195.0h0 M539.0 195.0h0 M569.0 195.0h0 M599.0 195.0h0 M629.0 195.0h0 M659.0 195.0h0 M311.0 225.0h0 M341.0 225.0h0 M371.0 225.0h0 M401.0 225.0h0 M431.0 225.0h0 M479.0 225.0h0 M539.0 225.0h0 M569.0 225.0h0 M599.0 225.0h0 M629.0 225.0h0 M659.0 225.0h0 M281.0 255.0h0 M341.0 255.0h0 M371.0 255.0h0 M431.0 255.0h0 M479.0 255.0h0 M509.0 255.0h0 M539.0 255.0h0 M569.0 255.0h0 M599.0 255.0h0 M659.0 255.0h0 M281.0 285.0h0 M311.0 285.0h0 M341.0 285.0h0 M401.0 285.0h0 M431.0 285.0h0 M479.0 285.0h0 M509.0 285.0h0 M539.0 285.0h0 M569.0 285.0h0 M599.0 285.0h0 M629.0 285.0h0 M311.0 315.0h0 M371.0 315.0h0 M401.0 315.0h0 M431.0 315.0h0 M479.0 315.0h0 M509.0 315.0h0 M599.0 315.0h0 M629.0 315.0h0 M659.0 315.0h0 M281.0 355.0h0 M341.0 355.0h0 M371.0 355.0h0 M401.0 355.0h0 M431.0 355.0h0 M479.0 355.0h0 M539.0 355.0h0 M569.0 355.0h0 M599.0 355.0h0 M629.0 355.0h0 M659.0 355.0h0 M281.0 385.0h0 M341.0 385.0h0 M371.0 385.0h0 M431.0 385.0h0 M509.0 385.0h0 M539.0 385.0h0 M569.0 385.0h0 M599.0 385.0h0 M629.0 385.0h0 M659.0 385.0h0 M281.0 415.0h0 M341.0 415.0h0 M371.0 415.0h0 M401.0 415.0h0 M431.0 415.0h0 M479.0 415.0h0 M509.0 415.0h0 M539.0 415.0h0 M569.0 415.0h0 M629.0 415.0h0 M659.0 415.0h0 M281.0 445.0h0 M311.0 445.0h0 M371.0 445.0h0 M401.0 445.0h0 M431.0 445.0h0 M479.0 445.0h0 M509.0 445.0h0 M539.0 445.0h0 M569.0 445.0h0 M599.0 445.0h0 M629.0 445.0h0 M281.0 475.0h0 M311.0 475.0h0 M341.0 475.0h0 M371.0 475.0h0 M431.0 475.0h0 M479.0 475.0h0 M509.0 475.0h0 M539.0 475.0h0 M569.0 475.0h0 M599.0 475.0h0 M629.0 475.0h0 M659.0 475.0h0 M281.0 505.0h0 M311.0 505.0h0 M341.0 505.0h0 M371.0 505.0h0 M479.0 505.0h0 M509.0 505.0h0 M539.0 505.0h0 M569.0 505.0h0 M599.0 505.0h0 M629.0 505.0h0" stroke="#3A4166" stroke-width="3.2" stroke-linecap="round"/>
 <path d="M281.0 155.0v20 M341.0 155.0v20 M311.0 185.0v20 M281.0 215.0v20 M311.0 245.0v20 M401.0 245.0v20 M371.0 275.0v20 M281.0 305.0v20 M341.0 305.0v20 M311.0 345.0v20 M311.0 375.0v20 M401.0 375.0v20 M311.0 405.0v20 M341.0 435.0v20 M401.0 465.0v20 M401.0 495.0v20 M431.0 495.0v20" stroke="#E6E9F5" stroke-width="8" stroke-linecap="round"/>
 <path d="M469.0 165.0h20 M529.0 165.0h20 M589.0 165.0h20 M469.0 195.0h20 M499.0 195.0h20 M499.0 225.0h20 M619.0 255.0h20 M649.0 285.0h20 M529.0 315.0h20 M559.0 315.0h20 M499.0 355.0h20 M469.0 385.0h20 M589.0 415.0h20 M649.0 445.0h20 M649.0 505.0h20" stroke="#F0B43C" stroke-width="8" stroke-linecap="round"/>
+<g clip-path="url(#plotclip)"><rect class="scan" x="154" y="146" width="90" height="378" fill="url(#scang)"/></g>
 </svg>

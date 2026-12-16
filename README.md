@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="CyberNova：名字以丝线浮线织在平纹底布上，上方一排孔位用 8 位 ASCII 编码同一个名字，像提花机的纹板" src="./assets/banner-light.svg" width="100%">
+  <img alt="CyberNova：名字以丝线浮线织在平纹底布上，上方一排金色孔位用 8 位 ASCII 编码同一个名字，底部梭子沿纬线往复" src="./assets/banner-light.svg" width="100%">
 </picture>
 
 <p>
@@ -11,6 +11,13 @@
 
 做一些边界清楚的工具与框架：Agent 管控与 LLM 网关、跑在自己 Cloudflare 账户里的服务、浏览器端的图形运行时，以及贴近硬件的系统工具。  
 *Tools with clear boundaries, from agent gateways to browser GPUs.*
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <img alt="" src="./assets/divider-light.svg" width="100%">
+  </picture>
+</p>
 
 ## 关注方向
 
@@ -23,40 +30,67 @@
 
 ## 精选项目
 
-### [Weftale 织叙](https://github.com/CyberNova2333/weftale)
+<sub>卡片数据由 GitHub Actions 每 6 小时自动刷新，语言、协议、Star 与最近提交时间会随仓库更新。</sub>
 
-<sub>TypeScript，AGPL-3.0</sub>  
-用 Cordis 管理插件的视觉小说（ADV）框架。同一套前端代码可以直接在浏览器里运行，也可以用 Tauri 2 打包成桌面或移动端应用；外部剧本在隔离的 Worker 与 Rust/WASM 模块中转译为中立的中间表示。  
-[在线主页](https://weftale.cbnv.me)&emsp;[契约与架构规范](https://github.com/CyberNova2333/weftale-spec)&emsp;[扩展商店](https://shop.weftale.cbnv.me/)
+<p align="center">
+  <a href="https://github.com/CyberNova2333/weftale">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/weftale-dark.svg">
+      <img alt="Weftale 织叙：用 Cordis 做插件管理的视觉小说（ADV）开发框架，同一套前端代码可在浏览器和 Tauri 2 应用中运行" src="./assets/cards/weftale-light.svg">
+    </picture>
+  </a><br>
+  <sub><a href="https://weftale.cbnv.me">在线主页</a> · <a href="https://docs.cbnv.me/weftale/">在线文档</a> · <a href="https://github.com/CyberNova2333/weftale-spec">契约与架构规范</a> · <a href="https://shop.weftale.cbnv.me/">扩展商店</a></sub>
+</p>
 
-### [LoomWard](https://github.com/CyberNova2333/loomward)
+<p align="center">
+  <a href="https://github.com/CyberNova2333/loomward">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/loomward-dark.svg">
+      <img alt="LoomWard：基于 Cordis 4 微内核的个人综合 Agent 管控平台，支持逐参人工审批、沙箱执行、MCP 聚合与 Cloudflare 远程中继" src="./assets/cards/loomward-light.svg">
+    </picture>
+  </a><br>
+  <sub><a href="https://loomward.cbnv.me">只读控制台演示</a> · <a href="https://docs.cbnv.me/loomward/">在线文档</a></sub>
+</p>
 
-<sub>JavaScript，AGPL-3.0</sub>  
-个人用的 Agent 管控平台，基于 Cordis 4 微内核。工具调用在本机逐个参数人工审批，可放进 Docker 沙箱或宿主原生模式执行；聚合第三方 MCP，带防泄漏护栏和人机决策台账，远程访问走 Cloudflare 上的 OAuth 2.1 中继。  
-[只读控制台演示](https://loomward.cbnv.me)
+<p align="center">
+  <a href="https://github.com/CyberNova2333/cloudforge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cloudforge-dark.svg">
+      <img alt="CloudForge：跑在自己 Cloudflare 账户里的单租户 Git 托管服务，包含 Git HTTPS/LFS 仓库、堆叠 PR、容器 CI 与 AI 辅助代码审查" src="./assets/cards/cloudforge-light.svg">
+    </picture>
+  </a><br>
+  <sub><a href="https://cloudforge.cbnv.me">项目主页</a> · <a href="https://docs.cbnv.me/cloudforge/docs/">在线文档</a> · 基于 <a href="https://github.com/choyiny/gitorange">choyiny/gitorange</a> 分叉演进</sub>
+</p>
 
-### [CloudForge](https://github.com/CyberNova2333/cloudforge)
+<p align="center">
+  <a href="https://github.com/CyberNova2333/frameflow">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/frameflow-dark.svg">
+      <img alt="FrameFlow：面向浏览器的帧流工作流套件，含 GameFI 光流插帧与 GameSR 2× 超分，提供 WebGPU / WebGL2 双后端运行时" src="./assets/cards/frameflow-light.svg">
+    </picture>
+  </a><br>
+  <sub><a href="https://frameflow.cbnv.me">项目主页</a></sub>
+</p>
 
-<sub>TypeScript，AGPL-3.0</sub>  
-跑在自己 Cloudflare 账户里的单租户 Git 托管：Git HTTPS/LFS 仓库、堆叠 PR、容器 CI 和 AI 辅助代码审查。由 [choyiny/gitorange](https://github.com/choyiny/gitorange) 分叉演进而来。  
-[项目主页](https://cloudforge.cbnv.me)
+<p align="center">
+  <a href="https://github.com/CyberNova2333/anabranch-core">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/anabranch-core-dark.svg">
+      <img alt="Anabranch Core：面向 Java 8 与 Android minSdk 21 的零第三方依赖多源分块下载库，支持镜像换源、断点续传与逐块校验" src="./assets/cards/anabranch-core-light.svg">
+    </picture>
+  </a><br>
+  <sub><a href="https://anabranch-core.cbnv.me">策略回放演示</a> · <a href="https://docs.cbnv.me/anabranch-core/">在线文档</a></sub>
+</p>
 
-### [FrameFlow](https://github.com/CyberNova2333/frameflow)
-
-<sub>JavaScript，AGPL-3.0</sub>  
-面向浏览器的帧流工作流套件：GameFI 光流插帧与 GameSR 2× 超分。覆盖用 PyTorch 训练、蒸馏、导出，到零依赖的 WebGPU / WebGL2 双后端运行时。  
-[项目主页](https://frameflow.cbnv.me)
-
-### [Anabranch Core](https://github.com/CyberNova2333/anabranch-core)
-
-<sub>Java，Apache-2.0</sub>  
-面向 Java 8 与 Android minSdk 21 的多源分块下载库，核心无第三方依赖。支持镜像换源、有界重试、断点续传，调用方提供摘要时逐块校验；aria2 JNI 后端作为独立 artifact 提供。  
-[策略回放演示](https://anabranch-core.cbnv.me)
-
-### [mechrevo-linux-control](https://github.com/CyberNova2333/mechrevo-linux-control)
-
-<sub>Rust，Apache-2.0</sub>  
-机械革命耀世系列笔记本的 Linux 硬件控制套件：Tauri 2 + Vue 3 桌面控制台、Rust CLI 与系统服务，涵盖灯效、蓝牙水冷、EC 功耗与风扇调校，以及 NVIDIA 休眠修复。
+<p align="center">
+  <a href="https://github.com/CyberNova2333/mechrevo-linux-control">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mechrevo-linux-control-dark.svg">
+      <img alt="mechrevo-linux-control：面向机械革命耀世系列的 Linux 硬件控制套件，Tauri 2 + Vue 3 桌面控制台、Rust CLI 与系统服务" src="./assets/cards/mechrevo-linux-control-light.svg">
+    </picture>
+  </a><br>
+  <sub><a href="https://mechrevo-linux-control.cbnv.me">项目主页</a></sub>
+</p>
 
 ## 技术经纬
 
