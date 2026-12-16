@@ -13,8 +13,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&size=20&duration=3200&pause=1400&center=true&vCenter=true&width=560&height=42&color=E9ECF8&lines=%E5%81%9A%E4%B8%80%E4%BA%9B%E8%BE%B9%E7%95%8C%E6%B8%85%E6%A5%9A%E7%9A%84%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%A1%86%E6%9E%B6%3BAgent+%E7%AE%A1%E6%8E%A7+%C2%B7+LLM+%E7%BD%91%E5%85%B3+%C2%B7+%E8%87%AA%E6%89%98%E7%AE%A1%E8%BE%B9%E7%BC%98%3B%E6%B5%8F%E8%A7%88%E5%99%A8%E5%9B%BE%E5%BD%A2%E8%BF%90%E8%A1%8C%E6%97%B6+%C2%B7+%E8%B4%B4%E8%BF%91%E7%A1%AC%E4%BB%B6%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%B7%A5%E5%85%B7%3BTools+with+clear+boundaries.">
-    <img alt="做一些边界清楚的工具与框架；Agent 管控 · LLM 网关 · 自托管边缘；浏览器图形运行时 · 贴近硬件的系统工具；Tools with clear boundaries." src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&size=20&duration=3200&pause=1400&center=true&vCenter=true&width=560&height=42&color=26317F&lines=%E5%81%9A%E4%B8%80%E4%BA%9B%E8%BE%B9%E7%95%8C%E6%B8%85%E6%A5%9A%E7%9A%84%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%A1%86%E6%9E%B6%3BAgent+%E7%AE%A1%E6%8E%A7+%C2%B7+LLM+%E7%BD%91%E5%85%B3+%C2%B7+%E8%87%AA%E6%89%98%E7%AE%A1%E8%BE%B9%E7%BC%98%3B%E6%B5%8F%E8%A7%88%E5%99%A8%E5%9B%BE%E5%BD%A2%E8%BF%90%E8%A1%8C%E6%97%B6+%C2%B7+%E8%B4%B4%E8%BF%91%E7%A1%AC%E4%BB%B6%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%B7%A5%E5%85%B7%3BTools+with+clear+boundaries.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&size=20&duration=3200&pause=1400&center=true&vCenter=true&width=560&height=42&color=589FE4&lines=%E5%81%9A%E4%B8%80%E4%BA%9B%E8%BE%B9%E7%95%8C%E6%B8%85%E6%A5%9A%E7%9A%84%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%A1%86%E6%9E%B6%3BAgent+%E7%AE%A1%E6%8E%A7+%C2%B7+LLM+%E7%BD%91%E5%85%B3+%C2%B7+%E8%87%AA%E6%89%98%E7%AE%A1%E8%BE%B9%E7%BC%98%3B%E6%B5%8F%E8%A7%88%E5%99%A8%E5%9B%BE%E5%BD%A2%E8%BF%90%E8%A1%8C%E6%97%B6+%C2%B7+%E8%B4%B4%E8%BF%91%E7%A1%AC%E4%BB%B6%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%B7%A5%E5%85%B7%3BTools+with+clear+boundaries.">
+    <img alt="做一些边界清楚的工具与框架；Agent 管控 · LLM 网关 · 自托管边缘；浏览器图形运行时 · 贴近硬件的系统工具；Tools with clear boundaries." src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&size=20&duration=3200&pause=1400&center=true&vCenter=true&width=560&height=42&color=0C5CAB&lines=%E5%81%9A%E4%B8%80%E4%BA%9B%E8%BE%B9%E7%95%8C%E6%B8%85%E6%A5%9A%E7%9A%84%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%A1%86%E6%9E%B6%3BAgent+%E7%AE%A1%E6%8E%A7+%C2%B7+LLM+%E7%BD%91%E5%85%B3+%C2%B7+%E8%87%AA%E6%89%98%E7%AE%A1%E8%BE%B9%E7%BC%98%3B%E6%B5%8F%E8%A7%88%E5%99%A8%E5%9B%BE%E5%BD%A2%E8%BF%90%E8%A1%8C%E6%97%B6+%C2%B7+%E8%B4%B4%E8%BF%91%E7%A1%AC%E4%BB%B6%E7%9A%84%E7%B3%BB%E7%BB%9F%E5%B7%A5%E5%85%B7%3BTools+with+clear+boundaries.">
   </picture>
 </p>
 
@@ -83,19 +83,19 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&title_color=E9ECF8&text_color=E6E9F5&icon_color=F0B43C&bg_color=161C40&border_color=2A3050&card_width=360">
-    <img alt="CyberNova 的 GitHub 统计卡片：Stars、Commits、PR 与贡献项目" src="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&title_color=26317F&text_color=1F2A5C&icon_color=B7790A&bg_color=EDF0F7&border_color=D8DDE8&card_width=360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&title_color=589FE4&text_color=D4D4D8&icon_color=38BDF8&bg_color=111114&border_color=2A2A2E&card_width=360">
+    <img alt="CyberNova 的 GitHub 统计卡片：Stars、Commits、PR 与贡献项目" src="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&title_color=0C5CAB&text_color=3F3F46&icon_color=38BDF8&bg_color=FFFFFF&border_color=E4E4E7&card_width=360">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&title_color=E9ECF8&text_color=E6E9F5&bg_color=161C40&border_color=2A3050&card_width=340">
-    <img alt="最常用语言卡片：TypeScript、JavaScript、Python、Rust、CSS、Shell" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&title_color=26317F&text_color=1F2A5C&bg_color=EDF0F7&border_color=D8DDE8&card_width=340">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&title_color=589FE4&text_color=D4D4D8&bg_color=111114&border_color=2A2A2E&card_width=340">
+    <img alt="最常用语言卡片：TypeScript、JavaScript、Python、Rust、CSS、Shell" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&title_color=0C5CAB&text_color=3F3F46&bg_color=FFFFFF&border_color=E4E4E7&card_width=340">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CyberNova2333&background=161C40&border=2A3050&stroke=2A3050&ring=F0B43C&fire=F0B43C&currStreakNum=E6E9F5&sideNums=E6E9F5&currStreakLabel=B8C0DE&sideLabels=9198A1&dates=9198A1">
-    <img alt="GitHub 贡献连续记录卡片：总贡献、当前连续与最长连续天数" src="https://streak-stats.demolab.com?user=CyberNova2333&background=EDF0F7&border=D8DDE8&stroke=D8DDE8&ring=B7790A&fire=B7790A&currStreakNum=1F2A5C&sideNums=1F2A5C&currStreakLabel=26317F&sideLabels=57606A&dates=57606A">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CyberNova2333&background=111114&border=2A2A2E&stroke=2A2A2E&ring=589FE4&fire=38BDF8&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=589FE4&sideLabels=A1A1AA&dates=A1A1AA">
+    <img alt="GitHub 贡献连续记录卡片：总贡献、当前连续与最长连续天数" src="https://streak-stats.demolab.com?user=CyberNova2333&background=FFFFFF&border=E4E4E7&stroke=E4E4E7&ring=0C5CAB&fire=38BDF8&currStreakNum=09090B&sideNums=09090B&currStreakLabel=0C5CAB&sideLabels=71717A&dates=71717A">
   </picture>
 </p>
 

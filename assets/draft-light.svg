@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 534" width="770" height="534" role="img" aria-labelledby="t d">
 <title id="t">Project and technology draft</title>
 <desc id="d">Rows are public repositories, columns are technologies. Vertical marks are programming languages, horizontal marks are frameworks, platforms and runtimes.</desc>
-<g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif" font-size="16">
-<text x="285.0" y="138" transform="rotate(-52 285.0 138)" fill="#3B4573">TypeScript</text>
-<text x="315.0" y="138" transform="rotate(-52 315.0 138)" fill="#3B4573">JavaScript</text>
-<text x="345.0" y="138" transform="rotate(-52 345.0 138)" fill="#3B4573">Rust</text>
-<text x="375.0" y="138" transform="rotate(-52 375.0 138)" fill="#3B4573">Java</text>
-<text x="405.0" y="138" transform="rotate(-52 405.0 138)" fill="#3B4573">Python</text>
-<text x="435.0" y="138" transform="rotate(-52 435.0 138)" fill="#3B4573">C</text>
-<text x="483.0" y="138" transform="rotate(-52 483.0 138)" fill="#3B4573">Cordis</text>
-<text x="513.0" y="138" transform="rotate(-52 513.0 138)" fill="#3B4573">Cloudflare Workers</text>
-<text x="543.0" y="138" transform="rotate(-52 543.0 138)" fill="#3B4573">Tauri 2</text>
-<text x="573.0" y="138" transform="rotate(-52 573.0 138)" fill="#3B4573">Vue</text>
-<text x="603.0" y="138" transform="rotate(-52 603.0 138)" fill="#3B4573">WebAssembly</text>
-<text x="633.0" y="138" transform="rotate(-52 633.0 138)" fill="#3B4573">WebGPU / WebGL2</text>
-<text x="663.0" y="138" transform="rotate(-52 663.0 138)" fill="#3B4573">Android</text>
-<path d="M46 335H674.0" stroke="#D8DDE8" stroke-width="1"/>
-<text x="250" y="170.5" text-anchor="end" fill="#1F2A5C" font-weight="600">weftale</text>
-<text x="250" y="200.5" text-anchor="end" fill="#1F2A5C" font-weight="600">loomward</text>
-<text x="250" y="230.5" text-anchor="end" fill="#1F2A5C" font-weight="600">cloudforge</text>
-<text x="250" y="260.5" text-anchor="end" fill="#1F2A5C" font-weight="600">frameflow</text>
-<text x="250" y="290.5" text-anchor="end" fill="#1F2A5C" font-weight="600">anabranch-core</text>
-<text x="250" y="320.5" text-anchor="end" fill="#1F2A5C" font-weight="600">mechrevo-linux-control</text>
-<text x="250" y="360.5" text-anchor="end" fill="#57606A">modelbridge</text>
-<text x="250" y="390.5" text-anchor="end" fill="#57606A">aegiscore</text>
-<text x="250" y="420.5" text-anchor="end" fill="#57606A">pagehaven</text>
-<text x="250" y="450.5" text-anchor="end" fill="#57606A">swipereaper</text>
-<text x="250" y="480.5" text-anchor="end" fill="#57606A">astrbot-resource-monitor</text>
-<text x="250" y="510.5" text-anchor="end" fill="#57606A">mumu-resukisu</text>
+<g font-family="&quot;IBM Plex Sans&quot;, &quot;Microsoft YaHei UI&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans SC&quot;, sans-serif" font-size="16">
+<text x="285.0" y="138" transform="rotate(-52 285.0 138)" fill="#3F3F46">TypeScript</text>
+<text x="315.0" y="138" transform="rotate(-52 315.0 138)" fill="#3F3F46">JavaScript</text>
+<text x="345.0" y="138" transform="rotate(-52 345.0 138)" fill="#3F3F46">Rust</text>
+<text x="375.0" y="138" transform="rotate(-52 375.0 138)" fill="#3F3F46">Java</text>
+<text x="405.0" y="138" transform="rotate(-52 405.0 138)" fill="#3F3F46">Python</text>
+<text x="435.0" y="138" transform="rotate(-52 435.0 138)" fill="#3F3F46">C</text>
+<text x="483.0" y="138" transform="rotate(-52 483.0 138)" fill="#3F3F46">Cordis</text>
+<text x="513.0" y="138" transform="rotate(-52 513.0 138)" fill="#3F3F46">Cloudflare Workers</text>
+<text x="543.0" y="138" transform="rotate(-52 543.0 138)" fill="#3F3F46">Tauri 2</text>
+<text x="573.0" y="138" transform="rotate(-52 573.0 138)" fill="#3F3F46">Vue</text>
+<text x="603.0" y="138" transform="rotate(-52 603.0 138)" fill="#3F3F46">WebAssembly</text>
+<text x="633.0" y="138" transform="rotate(-52 633.0 138)" fill="#3F3F46">WebGPU / WebGL2</text>
+<text x="663.0" y="138" transform="rotate(-52 663.0 138)" fill="#3F3F46">Android</text>
+<path d="M46 335H674.0" stroke="#E4E4E7" stroke-width="1"/>
+<text x="250" y="170.5" text-anchor="end" fill="#09090B" font-weight="600">weftale</text>
+<text x="250" y="200.5" text-anchor="end" fill="#09090B" font-weight="600">loomward</text>
+<text x="250" y="230.5" text-anchor="end" fill="#09090B" font-weight="600">cloudforge</text>
+<text x="250" y="260.5" text-anchor="end" fill="#09090B" font-weight="600">frameflow</text>
+<text x="250" y="290.5" text-anchor="end" fill="#09090B" font-weight="600">anabranch-core</text>
+<text x="250" y="320.5" text-anchor="end" fill="#09090B" font-weight="600">mechrevo-linux-control</text>
+<text x="250" y="360.5" text-anchor="end" fill="#71717A">modelbridge</text>
+<text x="250" y="390.5" text-anchor="end" fill="#71717A">aegiscore</text>
+<text x="250" y="420.5" text-anchor="end" fill="#71717A">pagehaven</text>
+<text x="250" y="450.5" text-anchor="end" fill="#71717A">swipereaper</text>
+<text x="250" y="480.5" text-anchor="end" fill="#71717A">astrbot-resource-monitor</text>
+<text x="250" y="510.5" text-anchor="end" fill="#71717A">mumu-resukisu</text>
 </g>
-<path d="M311.0 165.0h0 M371.0 165.0h0 M401.0 165.0h0 M431.0 165.0h0 M509.0 165.0h0 M569.0 165.0h0 M629.0 165.0h0 M659.0 165.0h0 M281.0 195.0h0 M341.0 195.0h0 M371.0 195.0h0 M401.0 195.0h0 M431.0 195.0h0 M539.0 195.0h0 M569.0 195.0h0 M599.0 195.0h0 M629.0 195.0h0 M659.0 195.0h0 M311.0 225.0h0 M341.0 225.0h0 M371.0 225.0h0 M401.0 225.0h0 M431.0 225.0h0 M479.0 225.0h0 M539.0 225.0h0 M569.0 225.0h0 M599.0 225.0h0 M629.0 225.0h0 M659.0 225.0h0 M281.0 255.0h0 M341.0 255.0h0 M371.0 255.0h0 M431.0 255.0h0 M479.0 255.0h0 M509.0 255.0h0 M539.0 255.0h0 M569.0 255.0h0 M599.0 255.0h0 M659.0 255.0h0 M281.0 285.0h0 M311.0 285.0h0 M341.0 285.0h0 M401.0 285.0h0 M431.0 285.0h0 M479.0 285.0h0 M509.0 285.0h0 M539.0 285.0h0 M569.0 285.0h0 M599.0 285.0h0 M629.0 285.0h0 M311.0 315.0h0 M371.0 315.0h0 M401.0 315.0h0 M431.0 315.0h0 M479.0 315.0h0 M509.0 315.0h0 M599.0 315.0h0 M629.0 315.0h0 M659.0 315.0h0 M281.0 355.0h0 M341.0 355.0h0 M371.0 355.0h0 M401.0 355.0h0 M431.0 355.0h0 M479.0 355.0h0 M539.0 355.0h0 M569.0 355.0h0 M599.0 355.0h0 M629.0 355.0h0 M659.0 355.0h0 M281.0 385.0h0 M341.0 385.0h0 M371.0 385.0h0 M431.0 385.0h0 M509.0 385.0h0 M539.0 385.0h0 M569.0 385.0h0 M599.0 385.0h0 M629.0 385.0h0 M659.0 385.0h0 M281.0 415.0h0 M341.0 415.0h0 M371.0 415.0h0 M401.0 415.0h0 M431.0 415.0h0 M479.0 415.0h0 M509.0 415.0h0 M539.0 415.0h0 M569.0 415.0h0 M629.0 415.0h0 M659.0 415.0h0 M281.0 445.0h0 M311.0 445.0h0 M371.0 445.0h0 M401.0 445.0h0 M431.0 445.0h0 M479.0 445.0h0 M509.0 445.0h0 M539.0 445.0h0 M569.0 445.0h0 M599.0 445.0h0 M629.0 445.0h0 M281.0 475.0h0 M311.0 475.0h0 M341.0 475.0h0 M371.0 475.0h0 M431.0 475.0h0 M479.0 475.0h0 M509.0 475.0h0 M539.0 475.0h0 M569.0 475.0h0 M599.0 475.0h0 M629.0 475.0h0 M659.0 475.0h0 M281.0 505.0h0 M311.0 505.0h0 M341.0 505.0h0 M371.0 505.0h0 M479.0 505.0h0 M509.0 505.0h0 M539.0 505.0h0 M569.0 505.0h0 M599.0 505.0h0 M629.0 505.0h0" stroke="#C9CFDD" stroke-width="3.2" stroke-linecap="round"/>
-<path d="M281.0 155.0v20 M341.0 155.0v20 M311.0 185.0v20 M281.0 215.0v20 M311.0 245.0v20 M401.0 245.0v20 M371.0 275.0v20 M281.0 305.0v20 M341.0 305.0v20 M311.0 345.0v20 M311.0 375.0v20 M401.0 375.0v20 M311.0 405.0v20 M341.0 435.0v20 M401.0 465.0v20 M401.0 495.0v20 M431.0 495.0v20" stroke="#26317F" stroke-width="8" stroke-linecap="round"/>
-<path d="M469.0 165.0h20 M529.0 165.0h20 M589.0 165.0h20 M469.0 195.0h20 M499.0 195.0h20 M499.0 225.0h20 M619.0 255.0h20 M649.0 285.0h20 M529.0 315.0h20 M559.0 315.0h20 M499.0 355.0h20 M469.0 385.0h20 M589.0 415.0h20 M649.0 445.0h20 M649.0 505.0h20" stroke="#B7790A" stroke-width="8" stroke-linecap="round"/>
+<path d="M311.0 165.0h0 M371.0 165.0h0 M401.0 165.0h0 M431.0 165.0h0 M509.0 165.0h0 M569.0 165.0h0 M629.0 165.0h0 M659.0 165.0h0 M281.0 195.0h0 M341.0 195.0h0 M371.0 195.0h0 M401.0 195.0h0 M431.0 195.0h0 M539.0 195.0h0 M569.0 195.0h0 M599.0 195.0h0 M629.0 195.0h0 M659.0 195.0h0 M311.0 225.0h0 M341.0 225.0h0 M371.0 225.0h0 M401.0 225.0h0 M431.0 225.0h0 M479.0 225.0h0 M539.0 225.0h0 M569.0 225.0h0 M599.0 225.0h0 M629.0 225.0h0 M659.0 225.0h0 M281.0 255.0h0 M341.0 255.0h0 M371.0 255.0h0 M431.0 255.0h0 M479.0 255.0h0 M509.0 255.0h0 M539.0 255.0h0 M569.0 255.0h0 M599.0 255.0h0 M659.0 255.0h0 M281.0 285.0h0 M311.0 285.0h0 M341.0 285.0h0 M401.0 285.0h0 M431.0 285.0h0 M479.0 285.0h0 M509.0 285.0h0 M539.0 285.0h0 M569.0 285.0h0 M599.0 285.0h0 M629.0 285.0h0 M311.0 315.0h0 M371.0 315.0h0 M401.0 315.0h0 M431.0 315.0h0 M479.0 315.0h0 M509.0 315.0h0 M599.0 315.0h0 M629.0 315.0h0 M659.0 315.0h0 M281.0 355.0h0 M341.0 355.0h0 M371.0 355.0h0 M401.0 355.0h0 M431.0 355.0h0 M479.0 355.0h0 M539.0 355.0h0 M569.0 355.0h0 M599.0 355.0h0 M629.0 355.0h0 M659.0 355.0h0 M281.0 385.0h0 M341.0 385.0h0 M371.0 385.0h0 M431.0 385.0h0 M509.0 385.0h0 M539.0 385.0h0 M569.0 385.0h0 M599.0 385.0h0 M629.0 385.0h0 M659.0 385.0h0 M281.0 415.0h0 M341.0 415.0h0 M371.0 415.0h0 M401.0 415.0h0 M431.0 415.0h0 M479.0 415.0h0 M509.0 415.0h0 M539.0 415.0h0 M569.0 415.0h0 M629.0 415.0h0 M659.0 415.0h0 M281.0 445.0h0 M311.0 445.0h0 M371.0 445.0h0 M401.0 445.0h0 M431.0 445.0h0 M479.0 445.0h0 M509.0 445.0h0 M539.0 445.0h0 M569.0 445.0h0 M599.0 445.0h0 M629.0 445.0h0 M281.0 475.0h0 M311.0 475.0h0 M341.0 475.0h0 M371.0 475.0h0 M431.0 475.0h0 M479.0 475.0h0 M509.0 475.0h0 M539.0 475.0h0 M569.0 475.0h0 M599.0 475.0h0 M629.0 475.0h0 M659.0 475.0h0 M281.0 505.0h0 M311.0 505.0h0 M341.0 505.0h0 M371.0 505.0h0 M479.0 505.0h0 M509.0 505.0h0 M539.0 505.0h0 M569.0 505.0h0 M599.0 505.0h0 M629.0 505.0h0" stroke="#D4D4D8" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M281.0 155.0v20 M341.0 155.0v20 M311.0 185.0v20 M281.0 215.0v20 M311.0 245.0v20 M401.0 245.0v20 M371.0 275.0v20 M281.0 305.0v20 M341.0 305.0v20 M311.0 345.0v20 M311.0 375.0v20 M401.0 375.0v20 M311.0 405.0v20 M341.0 435.0v20 M401.0 465.0v20 M401.0 495.0v20 M431.0 495.0v20" stroke="#0C5CAB" stroke-width="8" stroke-linecap="round"/>
+<path d="M469.0 165.0h20 M529.0 165.0h20 M589.0 165.0h20 M469.0 195.0h20 M499.0 195.0h20 M499.0 225.0h20 M619.0 255.0h20 M649.0 285.0h20 M529.0 315.0h20 M559.0 315.0h20 M499.0 355.0h20 M469.0 385.0h20 M589.0 415.0h20 M649.0 445.0h20 M649.0 505.0h20" stroke="#0284C7" stroke-width="8" stroke-linecap="round"/>
 </svg>

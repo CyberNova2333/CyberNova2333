@@ -9,6 +9,10 @@ assets/cards/<repo>-{light,dark}.svg. Files are only touched when their content
 changes, so scheduled runs (see .github/workflows/update-cards.yml) produce a
 commit only when something actually moved.
 
+Card styling mirrors the shared VitePress docs theme (surface/line/border,
+IBM Plex Sans, --adv-docs-* palette) and renders the license as a compact
+two-tone shields-style badge.
+
 Only the Python standard library is used. Tokens are read from GITHUB_TOKEN
 when present and never written anywhere.
 """
@@ -31,7 +35,7 @@ from build_assets import ASSETS, FONT, THEMES  # noqa: E402
 OWNER = "CyberNova2333"
 API_URL = f"https://api.github.com/users/{OWNER}/repos?per_page=100&type=owner&sort=pushed"
 
-# (repository name, display title, folio kicker)
+# (repository name, display title, folio kicker shown inline after the title)
 FEATURED = [
     ("weftale", "Weftale 织叙", "01 · 视觉小说框架"),
     ("loomward", "LoomWard", "02 · Agent 管控"),
@@ -41,14 +45,17 @@ FEATURED = [
     ("mechrevo-linux-control", "mechrevo-linux-control", "06 · 硬件控制"),
 ]
 
-CARD_W, CARD_H = 400, 156
+CARD_W, CARD_H = 400, 154
 PAD = 22
-KICKER_Y = 20
-TITLE_Y = 43
+TITLE_SIZE = 16.5
+TITLE_Y = 35
+KICKER_SIZE = 11
 DESC_SIZE = 12
-DESC_Y0 = 64
+DESC_Y0 = 58
 DESC_LH = 18
 META_Y = 131
+BADGE_SIZE = 9.5
+BADGE_H = 16
 
 
 def fetch_repos() -> dict[str, dict]:
@@ -101,6 +108,10 @@ def char_width(ch: str, size: float) -> float:
             return size * 0.64
         return size * 0.56
     return size
+
+
+def text_width(text: str, size: float) -> float:
+    return sum(char_width(ch, size) for ch in text)
 
 
 def tokenize(text: str) -> list[str]:
@@ -172,20 +183,73 @@ def normalize(item: dict, title: str, kicker: str) -> dict:
 def card_svg(theme: str, data: dict) -> str:
     t = THEMES[theme]
     esc = lambda s: html.escape(str(s), quote=True)  # noqa: E731
+    if theme == "light":
+        badge_label_bg, badge_label_fg = "#E8EFF7", t["primary"]
+        badge_value_bg, badge_value_fg = t["primary"], "#FFFFFF"
+    else:
+        badge_label_bg, badge_label_fg = "#1B2531", t["primary_bright"]
+        badge_value_bg, badge_value_fg = t["primary"], "#09090B"
+
     desc_lines = wrap_text(data["description"], DESC_SIZE, CARD_W - 2 * PAD, max_lines=3)
     desc_elts = "".join(
-        f'<text x="{PAD}" y="{DESC_Y0 + i * DESC_LH}" font-size="{DESC_SIZE}" fill="{t["ink"]}">'
+        f'<text x="{PAD}" y="{DESC_Y0 + i * DESC_LH}" font-size="{DESC_SIZE}" fill="{t["text_2"]}">'
         f'{esc(line)}</text>'
         for i, line in enumerate(desc_lines)
     )
-    meta = (
-        f'<tspan fill="{t["ink"]}" font-weight="600">{esc(data["language"])}</tspan>'
-        f'<tspan> · License </tspan><tspan fill="{t["ink"]}">{esc(data["license"])}</tspan>'
-        f'<tspan> · ★ </tspan><tspan fill="{t["ink"]}">{data["stars"]}</tspan>'
-        f'<tspan> · 更新 </tspan><tspan fill="{t["ink"]}">{esc(data["pushed"])}</tspan>'
+
+    # title + inline kicker
+    title_w = text_width(data["title"], TITLE_SIZE) * 1.03
+    kicker_x = PAD + title_w + 9
+    title_elts = (
+        f'<text x="{PAD}" y="{TITLE_Y}" font-size="{TITLE_SIZE}" font-weight="600" '
+        f'fill="{t["primary"]}">{esc(data["title"])}</text>'
+        f'<text x="{kicker_x:.1f}" y="{TITLE_Y}" font-size="{KICKER_SIZE}" '
+        f'fill="{t["muted"]}">{esc(data["kicker"])}</text>'
     )
-    # tiny jacquard-card accent in the top-right corner
-    dot_colors = [t["punch_on"], t["dot"], t["dot"], t["punch_on"]]
+
+    # meta row: language · shields-style license badge · stars · updated
+    meta_parts = []
+    cx = PAD
+    meta_parts.append(f'<circle cx="{PAD + 4}" cy="{META_Y - 3.5}" r="3.5" fill="{t["accent"]}"/>')
+    meta_parts.append(
+        f'<text x="{PAD + 13}" y="{META_Y}" font-size="11" font-weight="600" '
+        f'fill="{t["text"]}">{esc(data["language"])}</text>')
+    cx = PAD + 13 + text_width(data["language"], 11) * 1.03 + 9
+
+    label = "License"
+    value = data["license"]
+    label_w = text_width(label, BADGE_SIZE) * 1.04 + 12
+    value_w = text_width(value, BADGE_SIZE) * 1.04 + 12
+    badge_w = label_w + value_w
+    badge_x = cx
+    badge_y = META_Y - 12
+    meta_parts.append(
+        f'<clipPath id="bc"><rect x="{badge_x:.1f}" y="{badge_y}" width="{badge_w:.1f}" '
+        f'height="{BADGE_H}" rx="3"/></clipPath>'
+        f'<g clip-path="url(#bc)">'
+        f'<rect x="{badge_x:.1f}" y="{badge_y}" width="{label_w:.1f}" height="{BADGE_H}" '
+        f'fill="{badge_label_bg}"/>'
+        f'<rect x="{badge_x + label_w:.1f}" y="{badge_y}" width="{value_w:.1f}" '
+        f'height="{BADGE_H}" fill="{badge_value_bg}"/>'
+        f'</g>'
+        f'<text x="{badge_x + label_w / 2:.1f}" y="{badge_y + 11.4:.1f}" font-size="{BADGE_SIZE}" '
+        f'font-weight="600" text-anchor="middle" fill="{badge_label_fg}">{esc(label)}</text>'
+        f'<text x="{badge_x + label_w + value_w / 2:.1f}" y="{badge_y + 11.4:.1f}" '
+        f'font-size="{BADGE_SIZE}" font-weight="600" text-anchor="middle" '
+        f'fill="{badge_value_fg}">{esc(value)}</text>'
+    )
+    cx = badge_x + badge_w + 9
+
+    meta_parts.append(
+        f'<text x="{cx:.1f}" y="{META_Y}" font-size="11" fill="{t["muted"]}">'
+        f'<tspan>★ </tspan><tspan fill="{t["text"]}">{data["stars"]}</tspan></text>')
+    cx += text_width("★ ", 11) + text_width(str(data["stars"]), 11) + 9
+
+    meta_parts.append(
+        f'<text x="{cx:.1f}" y="{META_Y}" font-size="11" fill="{t["muted"]}">'
+        f'<tspan>更新 </tspan><tspan fill="{t["text"]}">{esc(data["pushed"])}</tspan></text>')
+
+    dot_colors = [t["accent"], t["dot"], t["dot"], t["accent"]]
     dots = "".join(
         f'<circle cx="{CARD_W - PAD - 24 + i * 8}" cy="16" r="2.1" fill="{color}"/>'
         for i, color in enumerate(dot_colors)
@@ -195,19 +259,15 @@ def card_svg(theme: str, data: dict) -> str:
         f'width="{CARD_W}" height="{CARD_H}" role="img" aria-labelledby="t d">',
         f'<title id="t">{esc(data["title"])}</title>',
         f'<desc id="d">{esc(data["title"])}（{esc(data["kicker"])}）：{esc(data["description"])} '
-        f'语言 {esc(data["language"])}，{esc(data["license"])}，{data["stars"]} stars，'
+        f'语言 {esc(data["language"])}，License {esc(data["license"])}，{data["stars"]} stars，'
         f'最近提交 {esc(data["pushed"])}。</desc>',
-        f'<rect x="0.5" y="0.5" width="{CARD_W - 1}" height="{CARD_H - 1}" rx="14" '
-        f'fill="{t["ground"]}" stroke="{t["rule"]}"/>',
+        f'<rect x="0.5" y="0.5" width="{CARD_W - 1}" height="{CARD_H - 1}" rx="8" '
+        f'fill="{t["surface"]}" stroke="{t["line"]}"/>',
         f'<g font-family="{FONT}">',
-        f'<text x="{PAD}" y="{KICKER_Y}" font-size="10" fill="{t["muted"]}" '
-        f'letter-spacing=".4">{esc(data["kicker"])}</text>',
+        title_elts,
         dots,
-        f'<text x="{PAD}" y="{TITLE_Y}" font-size="16.5" font-weight="600" fill="{t["float"]}">'
-        f'{esc(data["title"])}</text>',
         *([desc_elts] if desc_elts else []),
-        f'<circle cx="{PAD + 4}" cy="{META_Y - 3.5}" r="3.5" fill="{t["punch_on"]}"/>',
-        f'<text x="{PAD + 13}" y="{META_Y}" font-size="11" fill="{t["muted"]}">{meta}</text>',
+        *meta_parts,
         '</g>',
         '</svg>',
     ]

@@ -1,13 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 156" width="400" height="156" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 154" width="400" height="154" role="img" aria-labelledby="t d">
 <title id="t">CloudForge</title>
-<desc id="d">CloudForge（03 · 边缘自托管）：跑在自己 Cloudflare 账户里的单租户 Git 托管服务，包含 Git HTTPS/LFS 仓库、堆叠 PR、容器 CI 和 AI 辅助代码审查功能。 语言 TypeScript，AGPL-3.0，0 stars，最近提交 2026-12-14。</desc>
-<rect x="0.5" y="0.5" width="399" height="155" rx="14" fill="#161C40" stroke="#2A3050"/>
-<g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
-<text x="22" y="20" font-size="10" fill="#9198A1" letter-spacing=".4">03 · 边缘自托管</text>
-<circle cx="354" cy="16" r="2.1" fill="#F0B43C"/><circle cx="362" cy="16" r="2.1" fill="#3A4166"/><circle cx="370" cy="16" r="2.1" fill="#3A4166"/><circle cx="378" cy="16" r="2.1" fill="#F0B43C"/>
-<text x="22" y="43" font-size="16.5" font-weight="600" fill="#E9ECF8">CloudForge</text>
-<text x="22" y="64" font-size="12" fill="#E6E9F5">跑在自己 Cloudflare 账户里的单租户 Git 托管服务，包含 Git</text><text x="22" y="82" font-size="12" fill="#E6E9F5">HTTPS/LFS 仓库、堆叠 PR、容器 CI 和 AI 辅助代码审查功能。</text>
-<circle cx="26" cy="127.5" r="3.5" fill="#F0B43C"/>
-<text x="35" y="131" font-size="11" fill="#9198A1"><tspan fill="#E6E9F5" font-weight="600">TypeScript</tspan><tspan> · License </tspan><tspan fill="#E6E9F5">AGPL-3.0</tspan><tspan> · ★ </tspan><tspan fill="#E6E9F5">0</tspan><tspan> · 更新 </tspan><tspan fill="#E6E9F5">2026-12-14</tspan></text>
+<desc id="d">CloudForge（03 · 边缘自托管）：跑在自己 Cloudflare 账户里的单租户 Git 托管服务，包含 Git HTTPS/LFS 仓库、堆叠 PR、容器 CI 和 AI 辅助代码审查功能。 语言 TypeScript，License AGPL-3.0，0 stars，最近提交 2026-12-16。</desc>
+<rect x="0.5" y="0.5" width="399" height="153" rx="8" fill="#111114" stroke="#2A2A2E"/>
+<g font-family="&quot;IBM Plex Sans&quot;, &quot;Microsoft YaHei UI&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans SC&quot;, sans-serif">
+<text x="22" y="35" font-size="16.5" font-weight="600" fill="#589FE4">CloudForge</text><text x="124.5" y="35" font-size="11" fill="#A1A1AA">03 · 边缘自托管</text>
+<circle cx="354" cy="16" r="2.1" fill="#38BDF8"/><circle cx="362" cy="16" r="2.1" fill="#3F3F46"/><circle cx="370" cy="16" r="2.1" fill="#3F3F46"/><circle cx="378" cy="16" r="2.1" fill="#38BDF8"/>
+<text x="22" y="58" font-size="12" fill="#D4D4D8">跑在自己 Cloudflare 账户里的单租户 Git 托管服务，包含 Git</text><text x="22" y="76" font-size="12" fill="#D4D4D8">HTTPS/LFS 仓库、堆叠 PR、容器 CI 和 AI 辅助代码审查功能。</text>
+<circle cx="26" cy="127.5" r="3.5" fill="#38BDF8"/>
+<text x="35" y="131" font-size="11" font-weight="600" fill="#FAFAFA">TypeScript</text>
+<clipPath id="bc"><rect x="106.3" y="119" width="107.4" height="16" rx="3"/></clipPath><g clip-path="url(#bc)"><rect x="106.3" y="119" width="49.0" height="16" fill="#1B2531"/><rect x="155.3" y="119" width="58.4" height="16" fill="#589FE4"/></g><text x="130.8" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#7FBCF0">License</text><text x="184.5" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#09090B">AGPL-3.0</text>
+<text x="222.7" y="131" font-size="11" fill="#A1A1AA"><tspan>★ </tspan><tspan fill="#FAFAFA">0</tspan></text>
+<text x="253.0" y="131" font-size="11" fill="#A1A1AA"><tspan>更新 </tspan><tspan fill="#FAFAFA">2026-12-16</tspan></text>
 </g>
 </svg>
