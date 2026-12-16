@@ -32,45 +32,15 @@
 <sub>卡片数据由 GitHub Actions 每 6 小时自动刷新，语言、协议、Star 与最近提交时间会随仓库更新。</sub>
 
 <p align="center">
-  <a href="https://github.com/CyberNova2333/weftale">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/weftale-dark.svg">
-      <img alt="Weftale 织叙（01 · 视觉小说框架）：用 Cordis 做插件管理的视觉小说（ADV）开发框架，同一套前端代码可在浏览器和 Tauri 2 应用中运行" src="./assets/cards/weftale-light.svg">
-    </picture>
-  </a>&emsp;<a href="https://github.com/CyberNova2333/loomward">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/loomward-dark.svg">
-      <img alt="LoomWard（02 · Agent 管控）：基于 Cordis 4 微内核的个人综合 Agent 管控平台，支持逐参人工审批、沙箱执行、MCP 聚合与 Cloudflare 远程中继" src="./assets/cards/loomward-light.svg">
-    </picture>
-  </a>
+  <a href="https://github.com/CyberNova2333/weftale"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/weftale-dark.svg"><img alt="Weftale 织叙（01 · 视觉小说框架）：用 Cordis 做插件管理的视觉小说（ADV）开发框架，同一套前端代码可在浏览器和 Tauri 2 应用中运行" src="./assets/cards/weftale-light.svg"></picture></a>&emsp;<a href="https://github.com/CyberNova2333/loomward"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/loomward-dark.svg"><img alt="LoomWard（02 · Agent 管控）：基于 Cordis 4 微内核的个人综合 Agent 管控平台，支持逐参人工审批、沙箱执行、MCP 聚合与 Cloudflare 远程中继" src="./assets/cards/loomward-light.svg"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/CyberNova2333/cloudforge">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cloudforge-dark.svg">
-      <img alt="CloudForge（03 · 边缘自托管）：跑在自己 Cloudflare 账户里的单租户 Git 托管服务，包含 Git HTTPS/LFS 仓库、堆叠 PR、容器 CI 与 AI 辅助代码审查" src="./assets/cards/cloudforge-light.svg">
-    </picture>
-  </a>&emsp;<a href="https://github.com/CyberNova2333/frameflow">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/frameflow-dark.svg">
-      <img alt="FrameFlow（04 · 图形运行时）：面向浏览器的帧流工作流套件，含 GameFI 光流插帧与 GameSR 2× 超分，提供 WebGPU / WebGL2 双后端运行时" src="./assets/cards/frameflow-light.svg">
-    </picture>
-  </a>
+  <a href="https://github.com/CyberNova2333/cloudforge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cloudforge-dark.svg"><img alt="CloudForge（03 · 边缘自托管）：跑在自己 Cloudflare 账户里的单租户 Git 托管服务，包含 Git HTTPS/LFS 仓库、堆叠 PR、容器 CI 与 AI 辅助代码审查" src="./assets/cards/cloudforge-light.svg"></picture></a>&emsp;<a href="https://github.com/CyberNova2333/frameflow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/frameflow-dark.svg"><img alt="FrameFlow（04 · 图形运行时）：面向浏览器的帧流工作流套件，含 GameFI 光流插帧与 GameSR 2× 超分，提供 WebGPU / WebGL2 双后端运行时" src="./assets/cards/frameflow-light.svg"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/CyberNova2333/anabranch-core">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/anabranch-core-dark.svg">
-      <img alt="Anabranch Core（05 · 下载基础库）：面向 Java 8 与 Android minSdk 21 的零第三方依赖多源分块下载库，支持镜像换源、断点续传与逐块校验" src="./assets/cards/anabranch-core-light.svg">
-    </picture>
-  </a>&emsp;<a href="https://github.com/CyberNova2333/mechrevo-linux-control">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mechrevo-linux-control-dark.svg">
-      <img alt="mechrevo-linux-control（06 · 硬件控制）：面向机械革命耀世系列的 Linux 硬件控制套件，Tauri 2 + Vue 3 桌面控制台、Rust CLI 与系统服务" src="./assets/cards/mechrevo-linux-control-light.svg">
-    </picture>
-  </a>
+  <a href="https://github.com/CyberNova2333/anabranch-core"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/anabranch-core-dark.svg"><img alt="Anabranch Core（05 · 下载基础库）：面向 Java 8 与 Android minSdk 21 的零第三方依赖多源分块下载库，支持镜像换源、断点续传与逐块校验" src="./assets/cards/anabranch-core-light.svg"></picture></a>&emsp;<a href="https://github.com/CyberNova2333/mechrevo-linux-control"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mechrevo-linux-control-dark.svg"><img alt="mechrevo-linux-control（06 · 硬件控制）：面向机械革命耀世系列的 Linux 硬件控制套件，Tauri 2 + Vue 3 桌面控制台、Rust CLI 与系统服务" src="./assets/cards/mechrevo-linux-control-light.svg"></picture></a>
 </p>
 
 <p align="center">
