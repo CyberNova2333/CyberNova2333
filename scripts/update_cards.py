@@ -31,22 +31,24 @@ from build_assets import ASSETS, FONT, THEMES  # noqa: E402
 OWNER = "CyberNova2333"
 API_URL = f"https://api.github.com/users/{OWNER}/repos?per_page=100&type=owner&sort=pushed"
 
-# (repository name, display title shown on the card)
+# (repository name, display title, folio kicker)
 FEATURED = [
-    ("weftale", "Weftale 织叙"),
-    ("loomward", "LoomWard"),
-    ("cloudforge", "CloudForge"),
-    ("frameflow", "FrameFlow"),
-    ("anabranch-core", "Anabranch Core"),
-    ("mechrevo-linux-control", "mechrevo-linux-control"),
+    ("weftale", "Weftale 织叙", "01 · 视觉小说框架"),
+    ("loomward", "LoomWard", "02 · Agent 管控"),
+    ("cloudforge", "CloudForge", "03 · 边缘自托管"),
+    ("frameflow", "FrameFlow", "04 · 图形运行时"),
+    ("anabranch-core", "Anabranch Core", "05 · 下载基础库"),
+    ("mechrevo-linux-control", "mechrevo-linux-control", "06 · 硬件控制"),
 ]
 
-CARD_W, CARD_H = 400, 150
+CARD_W, CARD_H = 400, 156
 PAD = 22
+KICKER_Y = 20
+TITLE_Y = 43
 DESC_SIZE = 12
-DESC_Y0 = 55
+DESC_Y0 = 64
 DESC_LH = 18
-META_Y = 123
+META_Y = 131
 
 
 def fetch_repos() -> dict[str, dict]:
@@ -150,7 +152,7 @@ def wrap_text(text: str, size: float, max_width: float, max_lines: int = 3) -> l
     return lines
 
 
-def normalize(item: dict, title: str) -> dict:
+def normalize(item: dict, title: str, kicker: str) -> dict:
     license_info = item.get("license") or {}
     spdx = license_info.get("spdx_id") or ""
     if not spdx or spdx == "NOASSERTION":
@@ -158,6 +160,7 @@ def normalize(item: dict, title: str) -> dict:
     pushed = (item.get("pushed_at") or "")[:10] or "—"
     return {
         "title": title,
+        "kicker": kicker,
         "description": " ".join((item.get("description") or "").split()),
         "language": item.get("language") or "—",
         "license": spdx,
@@ -181,17 +184,26 @@ def card_svg(theme: str, data: dict) -> str:
         f'<tspan> · ★ </tspan><tspan fill="{t["ink"]}">{data["stars"]}</tspan>'
         f'<tspan> · 更新 </tspan><tspan fill="{t["ink"]}">{esc(data["pushed"])}</tspan>'
     )
+    # tiny jacquard-card accent in the top-right corner
+    dot_colors = [t["punch_on"], t["dot"], t["dot"], t["punch_on"]]
+    dots = "".join(
+        f'<circle cx="{CARD_W - PAD - 24 + i * 8}" cy="16" r="2.1" fill="{color}"/>'
+        for i, color in enumerate(dot_colors)
+    )
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CARD_W} {CARD_H}" '
         f'width="{CARD_W}" height="{CARD_H}" role="img" aria-labelledby="t d">',
         f'<title id="t">{esc(data["title"])}</title>',
-        f'<desc id="d">{esc(data["title"])}：{esc(data["description"])} '
+        f'<desc id="d">{esc(data["title"])}（{esc(data["kicker"])}）：{esc(data["description"])} '
         f'语言 {esc(data["language"])}，{esc(data["license"])}，{data["stars"]} stars，'
         f'最近提交 {esc(data["pushed"])}。</desc>',
         f'<rect x="0.5" y="0.5" width="{CARD_W - 1}" height="{CARD_H - 1}" rx="14" '
         f'fill="{t["ground"]}" stroke="{t["rule"]}"/>',
         f'<g font-family="{FONT}">',
-        f'<text x="{PAD}" y="34" font-size="16.5" font-weight="600" fill="{t["float"]}">'
+        f'<text x="{PAD}" y="{KICKER_Y}" font-size="10" fill="{t["muted"]}" '
+        f'letter-spacing=".4">{esc(data["kicker"])}</text>',
+        dots,
+        f'<text x="{PAD}" y="{TITLE_Y}" font-size="16.5" font-weight="600" fill="{t["float"]}">'
         f'{esc(data["title"])}</text>',
         *([desc_elts] if desc_elts else []),
         f'<circle cx="{PAD + 4}" cy="{META_Y - 3.5}" r="3.5" fill="{t["punch_on"]}"/>',
@@ -207,11 +219,11 @@ def main() -> int:
     cards_dir = ASSETS / "cards"
     cards_dir.mkdir(parents=True, exist_ok=True)
     changed = 0
-    for repo, title in FEATURED:
+    for repo, title, kicker in FEATURED:
         item = repos.get(repo)
         if item is None:
             raise RuntimeError(f"featured repository not found or not public: {OWNER}/{repo}")
-        data = normalize(item, title)
+        data = normalize(item, title, kicker)
         for theme in THEMES:
             content = card_svg(theme, data)
             path = cards_dir / f"{repo}-{theme}.svg"
