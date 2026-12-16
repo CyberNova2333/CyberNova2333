@@ -34,5 +34,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/cards
-          git commit -m "chore(cards): refresh project metadata"
+          git commit -F - <<'MSG'
+          chore(cards): 刷新精选项目卡片元数据
+
+          原因与影响：依据公开 GitHub API 自动刷新项目卡片中的语言、License、Star 与最近提交时间。
+          文档: 仅更新 assets/cards/ 下的卡片 SVG，不涉及 README 文案。
+
+          [skip-hooks]
+          Generated-by: GitHub Actions
+          MSG
           git push
