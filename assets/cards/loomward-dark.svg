@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 156" width="400" height="156" role="img" aria-labelledby="t d">
 <title id="t">LoomWard</title>
-<desc id="d">LoomWard（02 · Agent 管控）：基于 Cordis 4 微内核与 pnpm monorepo 构建的个人综合 Agent 管控平台，融合 Cloudflare OAuth 2.1 远程中继、原生流式工具拦截、本机逐参人工审批、Docker 沙箱或多目录宿主原生模式、第三方 MCP 聚合、防泄漏护栏及人机决策台账。 语言 JavaScript，AGPL-3.0，0 stars，最近提交 2026-12-14。</desc>
+<desc id="d">LoomWard（02 · Agent 管控）：基于 Cordis 4 微内核与 pnpm monorepo 构建的个人综合 Agent 管控平台，融合 Cloudflare OAuth 2.1 远程中继、原生流式工具拦截、本机逐参人工审批、Docker 沙箱或多目录宿主原生模式、第三方 MCP 聚合、防泄漏护栏及人机决策台账。 语言 JavaScript，AGPL-3.0，0 stars，最近提交 2026-12-16。</desc>
 <rect x="0.5" y="0.5" width="399" height="155" rx="14" fill="#161C40" stroke="#2A3050"/>
 <g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
 <text x="22" y="20" font-size="10" fill="#9198A1" letter-spacing=".4">02 · Agent 管控</text>
@@ -8,6 +8,6 @@
 <text x="22" y="43" font-size="16.5" font-weight="600" fill="#E9ECF8">LoomWard</text>
 <text x="22" y="64" font-size="12" fill="#E6E9F5">基于 Cordis 4 微内核与 pnpm monorepo 构建的个人综合 Agent</text><text x="22" y="82" font-size="12" fill="#E6E9F5">管控平台，融合 Cloudflare OAuth 2.1 远程中继、原生流式工具</text><text x="22" y="100" font-size="12" fill="#E6E9F5">拦截、本机逐参人工审批、Docker 沙箱或多目录宿主原生模式…</text>
 <circle cx="26" cy="127.5" r="3.5" fill="#F0B43C"/>
-<text x="35" y="131" font-size="11" fill="#9198A1"><tspan fill="#E6E9F5" font-weight="600">JavaScript</tspan><tspan> · License </tspan><tspan fill="#E6E9F5">AGPL-3.0</tspan><tspan> · ★ </tspan><tspan fill="#E6E9F5">0</tspan><tspan> · 更新 </tspan><tspan fill="#E6E9F5">2026-12-14</tspan></text>
+<text x="35" y="131" font-size="11" fill="#9198A1"><tspan fill="#E6E9F5" font-weight="600">JavaScript</tspan><tspan> · License </tspan><tspan fill="#E6E9F5">AGPL-3.0</tspan><tspan> · ★ </tspan><tspan fill="#E6E9F5">0</tspan><tspan> · 更新 </tspan><tspan fill="#E6E9F5">2026-12-16</tspan></text>
 </g>
 </svg>
