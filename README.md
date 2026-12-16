@@ -1,15 +1,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="CyberNova：名字以丝线浮线织在平纹底布上，上方一排金色孔位用 8 位 ASCII 编码同一个名字，像提花机的纹板" src="./assets/banner-light.svg" width="100%">
+  <img alt="CyberNova：名字以丝线浮线织在平纹底布上，上方一排孔位用 8 位 ASCII 编码同一个名字，像提花机的纹板" src="./assets/banner-light.svg" width="100%">
 </picture>
 
-<p>
+<p align="center">
+  <strong>简体中文</strong> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <a href="https://www.cbnv.me">个人主页与项目索引</a>&emsp;
   <a href="https://docs.cbnv.me/">统一文档站</a>&emsp;
   <a href="https://weftale.cbnv.me">Weftale&nbsp;织叙</a>
 </p>
 
-做一些边界清楚的工具与框架：Agent 管控与 LLM 网关、跑在自己 Cloudflare 账户里的服务、浏览器端的图形运行时，以及贴近硬件的系统工具。
+<p align="center">做一些边界清楚的工具与框架：Agent 管控与 LLM 网关、跑在自己 Cloudflare 账户里的服务、浏览器端的图形运行时，以及贴近硬件的系统工具。</p>
 
 <p align="center">
   <picture>
@@ -53,19 +57,19 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&title_color=589FE4&text_color=D4D4D8&icon_color=38BDF8&bg_color=111114&border_color=2A2A2E&card_width=360">
-    <img alt="CyberNova 的 GitHub 统计卡片：Stars、Commits、PR 与贡献项目" src="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&title_color=0C5CAB&text_color=3F3F46&icon_color=38BDF8&bg_color=FFFFFF&border_color=E4E4E7&card_width=360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=cn&title_color=589FE4&text_color=D4D4D8&icon_color=38BDF8&bg_color=111114&border_color=2A2A2E&card_width=360">
+    <img alt="CyberNova 的 GitHub 统计卡片：Stars、Commits、PR 与贡献项目" src="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=cn&title_color=0C5CAB&text_color=3F3F46&icon_color=38BDF8&bg_color=FFFFFF&border_color=E4E4E7&card_width=360">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&title_color=589FE4&text_color=D4D4D8&bg_color=111114&border_color=2A2A2E&card_width=340">
-    <img alt="最常用语言卡片：TypeScript、JavaScript、Python、Rust、CSS、Shell" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&title_color=0C5CAB&text_color=3F3F46&bg_color=FFFFFF&border_color=E4E4E7&card_width=340">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=cn&title_color=589FE4&text_color=D4D4D8&bg_color=111114&border_color=2A2A2E&card_width=340">
+    <img alt="最常用语言卡片：TypeScript、JavaScript、Python、Rust、CSS、Shell" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=cn&title_color=0C5CAB&text_color=3F3F46&bg_color=FFFFFF&border_color=E4E4E7&card_width=340">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CyberNova2333&background=111114&border=2A2A2E&stroke=2A2A2E&ring=589FE4&fire=38BDF8&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=589FE4&sideLabels=A1A1AA&dates=A1A1AA">
-    <img alt="GitHub 贡献连续记录卡片：总贡献、当前连续与最长连续天数" src="https://streak-stats.demolab.com?user=CyberNova2333&background=FFFFFF&border=E4E4E7&stroke=E4E4E7&ring=0C5CAB&fire=38BDF8&currStreakNum=09090B&sideNums=09090B&currStreakLabel=0C5CAB&sideLabels=71717A&dates=71717A">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CyberNova2333&locale=zh_Hans&background=111114&border=2A2A2E&stroke=2A2A2E&ring=589FE4&fire=38BDF8&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=589FE4&sideLabels=A1A1AA&dates=A1A1AA">
+    <img alt="GitHub 贡献连续记录卡片：总贡献、当前连续与最长连续天数" src="https://streak-stats.demolab.com?user=CyberNova2333&locale=zh_Hans&background=FFFFFF&border=E4E4E7&stroke=E4E4E7&ring=0C5CAB&fire=38BDF8&currStreakNum=09090B&sideNums=09090B&currStreakLabel=0C5CAB&sideLabels=71717A&dates=71717A">
   </picture>
 </p>
 
@@ -85,7 +89,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/refs/heads/output/snake-dark.svg">
-    <img alt="GitHub 贡献记录贪吃蛇动画：一条金色小蛇沿贡献格子逐格吞下贡献点" src="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/refs/heads/output/snake-light.svg" width="100%">
+    <img alt="GitHub 贡献记录贪吃蛇动画：小蛇沿贡献格子逐格吞下贡献点" src="https://raw.githubusercontent.com/CyberNova2333/CyberNova2333/refs/heads/output/snake-light.svg" width="100%">
   </picture>
 </p>
 

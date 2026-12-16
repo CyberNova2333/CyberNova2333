@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 154" width="400" height="154" role="img" aria-labelledby="t d">
+<title id="t">Anabranch Core</title>
+<desc id="d">Anabranch Core (05 · Download Library): Zero-dependency multi-source chunked download library for Java 8 / Android minSdk 21: mirror switching, resumable transfers, and chunk verification. Language Java, License Apache-2.0, 0 stars, last push 2026-12-16.</desc>
+<rect x="0.5" y="0.5" width="399" height="153" rx="8" fill="#FFFFFF" stroke="#E4E4E7"/>
+<g font-family="&quot;IBM Plex Sans&quot;, &quot;Microsoft YaHei UI&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans SC&quot;, sans-serif">
+<text x="22" y="35" font-size="16.5" font-weight="600" fill="#0C5CAB">Anabranch Core</text><text x="162.5" y="35" font-size="11" fill="#71717A">05 · Download Library</text>
+<circle cx="354" cy="16" r="2.1" fill="#38BDF8"/><circle cx="362" cy="16" r="2.1" fill="#D4D4D8"/><circle cx="370" cy="16" r="2.1" fill="#D4D4D8"/><circle cx="378" cy="16" r="2.1" fill="#38BDF8"/>
+<text x="22" y="58" font-size="12" fill="#3F3F46">Zero-dependency multi-source chunked download library</text><text x="22" y="76" font-size="12" fill="#3F3F46">for Java 8 / Android minSdk 21: mirror switching,</text><text x="22" y="94" font-size="12" fill="#3F3F46">resumable transfers, and chunk verification.</text>
+<circle cx="26" cy="127.5" r="3.5" fill="#38BDF8"/>
+<text x="35" y="131" font-size="11" font-weight="600" fill="#09090B">Java</text>
+<clipPath id="bc"><rect x="70.3" y="119" width="116.1" height="16" rx="3"/></clipPath><g clip-path="url(#bc)"><rect x="70.3" y="119" width="49.0" height="16" fill="#E8EFF7"/><rect x="119.2" y="119" width="67.1" height="16" fill="#0C5CAB"/></g><text x="94.8" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#0C5CAB">License</text><text x="152.8" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#FFFFFF">Apache-2.0</text>
+<text x="195.4" y="131" font-size="11" fill="#71717A"><tspan>★ </tspan><tspan fill="#09090B">0</tspan></text>
+<text x="225.7" y="131" font-size="11" fill="#71717A"><tspan>Updated </tspan><tspan fill="#09090B">2026-12-16</tspan></text>
+</g>
+</svg>

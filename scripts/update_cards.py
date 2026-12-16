@@ -5,9 +5,10 @@ Usage: GITHUB_TOKEN=... python3 scripts/update_cards.py
 
 Reads public repository metadata for CyberNova2333 (description, main language,
 license, stars, last push date) through the GitHub REST API and rewrites
-assets/cards/<repo>-{light,dark}.svg. Files are only touched when their content
-changes, so scheduled runs (see .github/workflows/update-cards.yml) produce a
-commit only when something actually moved.
+assets/cards/<repo>-{light,dark}.svg (Chinese README) and
+assets/cards/<repo>-en-{light,dark}.svg (English README). Files are only touched
+when their content changes, so scheduled runs (see .github/workflows/update-cards.yml)
+produce a commit only when something actually moved.
 
 Card styling mirrors the shared VitePress docs theme (surface/line/border,
 IBM Plex Sans, --adv-docs-* palette) and renders the license as a compact
@@ -35,14 +36,55 @@ from build_assets import ASSETS, FONT, THEMES  # noqa: E402
 OWNER = "CyberNova2333"
 API_URL = f"https://api.github.com/users/{OWNER}/repos?per_page=100&type=owner&sort=pushed"
 
-# (repository name, display title, folio kicker shown inline after the title)
 FEATURED = [
-    ("weftale", "Weftale 织叙", "01 · 视觉小说框架"),
-    ("loomward", "LoomWard", "02 · Agent 管控"),
-    ("cloudforge", "CloudForge", "03 · 边缘自托管"),
-    ("frameflow", "FrameFlow", "04 · 图形运行时"),
-    ("anabranch-core", "Anabranch Core", "05 · 下载基础库"),
-    ("mechrevo-linux-control", "mechrevo-linux-control", "06 · 硬件控制"),
+    {
+        "repo": "weftale",
+        "title": "Weftale 织叙",
+        "title_en": "Weftale",
+        "kicker": "01 · 视觉小说框架",
+        "kicker_en": "01 · Visual Novel Framework",
+        "description_en": "Visual novel (ADV) framework with Cordis-based plugin management; runs in the browser and packages to desktop and mobile with Tauri 2.",
+    },
+    {
+        "repo": "loomward",
+        "title": "LoomWard",
+        "title_en": "LoomWard",
+        "kicker": "02 · Agent 管控",
+        "kicker_en": "02 · Agent Control",
+        "description_en": "Personal agent control platform on the Cordis 4 microkernel: per-argument approval, Docker or native sandboxing, MCP aggregation, and leak guardrails.",
+    },
+    {
+        "repo": "cloudforge",
+        "title": "CloudForge",
+        "title_en": "CloudForge",
+        "kicker": "03 · 边缘自托管",
+        "kicker_en": "03 · Edge Self-Hosting",
+        "description_en": "Single-tenant self-hosted Git and AI code-review platform inside your Cloudflare account: HTTPS/LFS repos, stacked PRs, and container CI.",
+    },
+    {
+        "repo": "frameflow",
+        "title": "FrameFlow",
+        "title_en": "FrameFlow",
+        "kicker": "04 · 图形运行时",
+        "kicker_en": "04 · Graphics Runtime",
+        "description_en": "Browser frame pipeline suite with GameFI optical-flow interpolation and GameSR 2× upscaling, from PyTorch training to a WebGPU / WebGL2 runtime.",
+    },
+    {
+        "repo": "anabranch-core",
+        "title": "Anabranch Core",
+        "title_en": "Anabranch Core",
+        "kicker": "05 · 下载基础库",
+        "kicker_en": "05 · Download Library",
+        "description_en": "Zero-dependency multi-source chunked download library for Java 8 / Android minSdk 21: mirror switching, resumable transfers, and chunk verification.",
+    },
+    {
+        "repo": "mechrevo-linux-control",
+        "title": "mechrevo-linux-control",
+        "title_en": "mechrevo-linux-control",
+        "kicker": "06 · 硬件控制",
+        "kicker_en": "06 · Hardware Control",
+        "description_en": "Linux hardware control suite for Mechrevo Yaoshi laptops: Tauri 2 + Vue 3 console, Rust CLI, and services for lighting, cooling, EC tuning, and suspend fixes.",
+    },
 ]
 
 CARD_W, CARD_H = 400, 154
@@ -163,16 +205,17 @@ def wrap_text(text: str, size: float, max_width: float, max_lines: int = 3) -> l
     return lines
 
 
-def normalize(item: dict, title: str, kicker: str) -> dict:
+def normalize(item: dict, spec: dict, lang: str) -> dict:
     license_info = item.get("license") or {}
     spdx = license_info.get("spdx_id") or ""
     if not spdx or spdx == "NOASSERTION":
         spdx = "自定义" if license_info else "未声明"
     pushed = (item.get("pushed_at") or "")[:10] or "—"
+    zh = lang == "zh"
     return {
-        "title": title,
-        "kicker": kicker,
-        "description": " ".join((item.get("description") or "").split()),
+        "title": spec["title"] if zh else spec["title_en"],
+        "kicker": spec["kicker"] if zh else spec["kicker_en"],
+        "description": " ".join((item.get("description") or "").split()) if zh else spec["description_en"],
         "language": item.get("language") or "—",
         "license": spdx,
         "stars": int(item.get("stargazers_count") or 0),
@@ -180,9 +223,11 @@ def normalize(item: dict, title: str, kicker: str) -> dict:
     }
 
 
-def card_svg(theme: str, data: dict) -> str:
+def card_svg(theme: str, data: dict, lang: str) -> str:
     t = THEMES[theme]
     esc = lambda s: html.escape(str(s), quote=True)  # noqa: E731
+    zh = lang == "zh"
+    updated_label = "更新 " if zh else "Updated "
     if theme == "light":
         badge_label_bg, badge_label_fg = "#E8EFF7", t["primary"]
         badge_value_bg, badge_value_fg = t["primary"], "#FFFFFF"
@@ -209,7 +254,6 @@ def card_svg(theme: str, data: dict) -> str:
 
     # meta row: language · shields-style license badge · stars · updated
     meta_parts = []
-    cx = PAD
     meta_parts.append(f'<circle cx="{PAD + 4}" cy="{META_Y - 3.5}" r="3.5" fill="{t["accent"]}"/>')
     meta_parts.append(
         f'<text x="{PAD + 13}" y="{META_Y}" font-size="11" font-weight="600" '
@@ -247,20 +291,28 @@ def card_svg(theme: str, data: dict) -> str:
 
     meta_parts.append(
         f'<text x="{cx:.1f}" y="{META_Y}" font-size="11" fill="{t["muted"]}">'
-        f'<tspan>更新 </tspan><tspan fill="{t["text"]}">{esc(data["pushed"])}</tspan></text>')
+        f'<tspan>{updated_label}</tspan><tspan fill="{t["text"]}">{esc(data["pushed"])}</tspan></text>')
 
     dot_colors = [t["accent"], t["dot"], t["dot"], t["accent"]]
     dots = "".join(
         f'<circle cx="{CARD_W - PAD - 24 + i * 8}" cy="16" r="2.1" fill="{color}"/>'
         for i, color in enumerate(dot_colors)
     )
+    if zh:
+        desc_text = (
+            f'{esc(data["title"])}（{esc(data["kicker"])}）：{esc(data["description"])} '
+            f'语言 {esc(data["language"])}，License {esc(data["license"])}，{data["stars"]} stars，'
+            f'最近提交 {esc(data["pushed"])}。')
+    else:
+        desc_text = (
+            f'{esc(data["title"])} ({esc(data["kicker"])}): {esc(data["description"])} '
+            f'Language {esc(data["language"])}, License {esc(data["license"])}, '
+            f'{data["stars"]} stars, last push {esc(data["pushed"])}.')
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CARD_W} {CARD_H}" '
         f'width="{CARD_W}" height="{CARD_H}" role="img" aria-labelledby="t d">',
         f'<title id="t">{esc(data["title"])}</title>',
-        f'<desc id="d">{esc(data["title"])}（{esc(data["kicker"])}）：{esc(data["description"])} '
-        f'语言 {esc(data["language"])}，License {esc(data["license"])}，{data["stars"]} stars，'
-        f'最近提交 {esc(data["pushed"])}。</desc>',
+        f'<desc id="d">{desc_text}</desc>',
         f'<rect x="0.5" y="0.5" width="{CARD_W - 1}" height="{CARD_H - 1}" rx="8" '
         f'fill="{t["surface"]}" stroke="{t["line"]}"/>',
         f'<g font-family="{FONT}">',
@@ -279,19 +331,21 @@ def main() -> int:
     cards_dir = ASSETS / "cards"
     cards_dir.mkdir(parents=True, exist_ok=True)
     changed = 0
-    for repo, title, kicker in FEATURED:
+    for spec in FEATURED:
+        repo = spec["repo"]
         item = repos.get(repo)
         if item is None:
             raise RuntimeError(f"featured repository not found or not public: {OWNER}/{repo}")
-        data = normalize(item, title, kicker)
-        for theme in THEMES:
-            content = card_svg(theme, data)
-            path = cards_dir / f"{repo}-{theme}.svg"
-            old = path.read_text(encoding="utf-8") if path.exists() else None
-            if old != content:
-                path.write_text(content, encoding="utf-8")
-                changed += 1
-                print(f"updated assets/cards/{path.name}")
+        for lang, suffix in (("zh", ""), ("en", "-en")):
+            data = normalize(item, spec, lang)
+            for theme in THEMES:
+                content = card_svg(theme, data, lang)
+                path = cards_dir / f"{repo}{suffix}-{theme}.svg"
+                old = path.read_text(encoding="utf-8") if path.exists() else None
+                if old != content:
+                    path.write_text(content, encoding="utf-8")
+                    changed += 1
+                    print(f"updated assets/cards/{path.name}")
         print(
             f"{repo}: {data['language']} · {data['license']} · "
             f"★ {data['stars']} · {data['pushed']}"

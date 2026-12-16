@@ -419,8 +419,8 @@ const q=new URLSearchParams(location.search);setTheme(q.get('theme')||'auto');se
 """
 
 
-def build_preview(svgs: dict[str, str]) -> str:
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+def build_preview(svgs: dict[str, str], readme_name: str = "README.md") -> str:
+    readme = (ROOT / readme_name).read_text(encoding="utf-8")
     body = render_markdown(readme)
 
     def data_uri(content: str) -> str:
@@ -454,6 +454,7 @@ def build_preview(svgs: dict[str, str]) -> str:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--preview-out", help="write a local preview HTML to this path")
+    parser.add_argument("--readme", default="README.md", help="README file to render in the preview (default: README.md)")
     args = parser.parse_args()
 
     ASSETS.mkdir(exist_ok=True)
@@ -471,7 +472,7 @@ def main():
                 svgs[f"cards/{path.name}"] = path.read_text(encoding="utf-8")
         out_path = Path(args.preview_out)
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(build_preview(svgs), encoding="utf-8")
+        out_path.write_text(build_preview(svgs, args.readme), encoding="utf-8")
         print(f"preview written: {out_path}")
 
 
