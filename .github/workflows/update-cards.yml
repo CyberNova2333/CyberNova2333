@@ -1,8 +1,7 @@
 name: Update project cards
 
 on:
-  schedule:
-    - cron: '23 */6 * * *'
+  # 定时由 Cloudflare Worker（workers/profile-cron）调用 workflow_dispatch 触发
   workflow_dispatch:
 
 permissions:

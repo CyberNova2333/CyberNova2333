@@ -1,8 +1,7 @@
 name: Generate contribution snake
 
 on:
-  schedule:
-    - cron: '17 3 * * *'
+  # 定时由 Cloudflare Worker（workers/profile-cron）调用 workflow_dispatch 触发
   workflow_dispatch:
   push:
     branches: [main]
