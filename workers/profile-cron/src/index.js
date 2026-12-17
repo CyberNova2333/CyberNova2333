@@ -4,7 +4,7 @@ const DEFAULT_REF = "main";
 /** Cron expression (UTC) -> workflow files to dispatch via workflow_dispatch. */
 export const WORKFLOWS_BY_CRON = {
   "0 */6 * * *": ["update-cards.yml"],
-  "0 3 * * *": ["snake.yml"],
+  "0 0 * * *": ["snake.yml"],
 };
 
 const REPOSITORY_RE = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;

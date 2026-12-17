@@ -7,7 +7,7 @@
 | Cron | 触发的工作流 |
 | :--- | :--- |
 | `0 */6 * * *` | `.github/workflows/update-cards.yml` |
-| `0 3 * * *` | `.github/workflows/snake.yml` |
+| `0 0 * * *` | `.github/workflows/snake.yml` |
 
 ## 配置
 
