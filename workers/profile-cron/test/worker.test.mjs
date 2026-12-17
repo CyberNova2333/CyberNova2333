@@ -16,14 +16,14 @@ function withFetch(t, handler) {
 }
 
 test("maps each cron expression to its workflow", () => {
-  assert.deepEqual(WORKFLOWS_BY_CRON["23 */6 * * *"], ["update-cards.yml"]);
-  assert.deepEqual(WORKFLOWS_BY_CRON["17 3 * * *"], ["snake.yml"]);
+  assert.deepEqual(WORKFLOWS_BY_CRON["0 */6 * * *"], ["update-cards.yml"]);
+  assert.deepEqual(WORKFLOWS_BY_CRON["0 3 * * *"], ["snake.yml"]);
 });
 
 test("dispatches the mapped workflow with bearer token and ref", async (t) => {
   const calls = withFetch(t, async () => new Response(null, { status: 204 }));
   const results = await worker.scheduled(
-    { cron: "23 */6 * * *" },
+    { cron: "0 */6 * * *" },
     { GITHUB_TOKEN: "test-token", GITHUB_REPOSITORY: "CyberNova2333/CyberNova2333", GITHUB_REF: "main" },
   );
   assert.deepEqual(results, [{ workflow: "update-cards.yml", status: 204 }]);

@@ -6,8 +6,8 @@
 
 | Cron | 触发的工作流 |
 | :--- | :--- |
-| `23 */6 * * *` | `.github/workflows/update-cards.yml` |
-| `17 3 * * *` | `.github/workflows/snake.yml` |
+| `0 */6 * * *` | `.github/workflows/update-cards.yml` |
+| `0 3 * * *` | `.github/workflows/snake.yml` |
 
 ## 配置
 
@@ -31,7 +31,7 @@ npm run deploy:dry    # Wrangler dry-run 打包检查
 ```bash
 cp .dev.vars.example .dev.vars   # 填入本地测试用 GITHUB_TOKEN，勿提交
 npm run dev                      # wrangler dev --test-scheduled
-curl "http://127.0.0.1:8787/__scheduled?cron=23+*/6+*+*+*"
+curl "http://127.0.0.1:8787/cdn-cgi/local/scheduled?cron=0+*/6+*+*+*"
 ```
 
 ## 部署与更新 Secret

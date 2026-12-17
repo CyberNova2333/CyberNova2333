@@ -12,7 +12,7 @@ preview_urls = false
 enabled = true
 
 [triggers]
-crons = ["23 */6 * * *", "17 3 * * *"]
+crons = ["0 */6 * * *", "0 3 * * *"]
 
 [vars]
 GITHUB_REPOSITORY = "CyberNova2333/CyberNova2333"
