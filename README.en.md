@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.cbnv.me">Personal site &amp; project index</a>&emsp;
-  <a href="https://docs.cbnv.me/">Documentation hub</a>&emsp;
-  <a href="https://weftale.cbnv.me">Weftale</a>
+  <a href="https://www.cbnv.me/en/">Personal site &amp; project index</a>&emsp;
+  <a href="https://docs.cbnv.me/en/">Documentation hub</a>&emsp;
+  <a href="https://docs.cbnv.me/weftale/en/">Weftale Docs</a>
 </p>
 
 <p align="center">Building tools and frameworks with clear boundaries: agent control and LLM gateways, services running in my own Cloudflare account, browser-side graphics runtimes, and system tools close to the hardware.</p>
@@ -29,7 +29,7 @@
 - **Graphics & runtimes in the browser**: WebGPU / WebGL2 inference, WebAssembly search and transpilation.
 - **Hardware & systems**: Linux laptop control console, Android daemons, and a zero-dependency Java download library.
 
-Most repositories state both what they can do and what they explicitly do not do; all documentation is published at [docs.cbnv.me](https://docs.cbnv.me/).
+Most repositories state both what they can do and what they explicitly do not do; all documentation is published at [docs.cbnv.me](https://docs.cbnv.me/en/).
 
 ## Featured Projects
 
@@ -48,9 +48,9 @@ Most repositories state both what they can do and what they explicitly do not do
 </p>
 
 <p align="center">
-  <sub><b>Weftale</b> <a href="https://weftale.cbnv.me">Website</a> · <a href="https://docs.cbnv.me/weftale/">Docs</a> · <a href="https://github.com/CyberNova2333/weftale-spec">Spec</a> · <a href="https://shop.weftale.cbnv.me/">Extensions</a>　　<b>LoomWard</b> <a href="https://loomward.cbnv.me">Demo</a> · <a href="https://docs.cbnv.me/loomward/">Docs</a></sub><br>
-  <sub><b>CloudForge</b> <a href="https://cloudforge.cbnv.me">Website</a> · <a href="https://docs.cbnv.me/cloudforge/docs/">Docs</a> (fork of <a href="https://github.com/choyiny/gitorange">choyiny/gitorange</a>)　　<b>FrameFlow</b> <a href="https://frameflow.cbnv.me">Website</a></sub><br>
-  <sub><b>Anabranch Core</b> <a href="https://anabranch-core.cbnv.me">Policy replay</a> · <a href="https://docs.cbnv.me/anabranch-core/">Docs</a>　　<b>mechrevo-linux-control</b> <a href="https://mechrevo-linux-control.cbnv.me">Website</a></sub>
+  <sub><b>Weftale</b> <a href="https://weftale.cbnv.me">Website</a> · <a href="https://docs.cbnv.me/weftale/en/">Docs</a> · <a href="https://github.com/CyberNova2333/weftale-spec">Spec</a> · <a href="https://shop.weftale.cbnv.me/en/">Extensions</a>　　<b>LoomWard</b> <a href="https://loomward.cbnv.me">Demo</a> · <a href="https://docs.cbnv.me/loomward/en/">Docs</a></sub><br>
+  <sub><b>CloudForge</b> <a href="https://cloudforge.cbnv.me">Website</a> · <a href="https://docs.cbnv.me/cloudforge/en/">Docs</a> (fork of <a href="https://github.com/choyiny/gitorange">choyiny/gitorange</a>)　　<b>FrameFlow</b> <a href="https://frameflow.cbnv.me">Website</a></sub><br>
+  <sub><b>Anabranch Core</b> <a href="https://anabranch-core.cbnv.me/en/">Policy replay</a> · <a href="https://docs.cbnv.me/anabranch-core/en/">Docs</a>　　<b>mechrevo-linux-control</b> <a href="https://mechrevo-linux-control.cbnv.me">Website</a></sub>
 </p>
 
 ## GitHub Stats
