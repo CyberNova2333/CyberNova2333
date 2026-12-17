@@ -8,6 +8,7 @@
 - `python3 scripts/build_assets.py --preview-out <path>`：生成 `assets/banner-*.svg`、`assets/draft-*.svg` 与本地预览页。
 - `.github/workflows/update-cards.yml`：每 6 小时或手动刷新项目卡片，文件有变化才提交。
 - `.github/workflows/snake.yml`：每日或手动把贡献蛇 SVG 发布到 `output` 分支；`output` 为生成产物分支。
+- `workers/profile-cron/`：Cloudflare Worker Cron 定时器（UTC 每 6 小时与每日），通过 `workflow_dispatch` 触发上述两个工作流；本地运行 `npm test` / `npm run deploy:dry`，`GITHUB_TOKEN` 仅通过 `wrangler secret put` 配置。
 - `assets/cards/` 与 `output` 分支不手工修改；版式或数据口径变化改脚本后重新生成。
 - `README.md` 为简体中文主页，`README.en.md` 为英文主页；调整版式、链接或数据卡片时同步两份，并保留语言切换行。英文卡片由 `scripts/update_cards.py` 生成 `-en-` 资源。
 

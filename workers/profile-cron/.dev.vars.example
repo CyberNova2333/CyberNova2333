@@ -1,0 +1,3 @@
+# Local-only example for `wrangler dev`. Never commit `.dev.vars`.
+# Use a fine-grained PAT limited to CyberNova2333/CyberNova2333 with Actions: read and write.
+GITHUB_TOKEN=replace-with-fine-grained-pat
