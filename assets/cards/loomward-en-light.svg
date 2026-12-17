@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 154" width="400" height="154" role="img" aria-labelledby="t d">
 <title id="t">LoomWard</title>
-<desc id="d">LoomWard (02 · Agent Control): Personal agent control platform on the Cordis 4 microkernel: per-argument approval, Docker or native sandboxing, MCP aggregation, and leak guardrails. Language JavaScript, License AGPL-3.0, 0 stars, last push 2026-12-16.</desc>
+<desc id="d">LoomWard (02 · Agent Control): Personal agent control platform on the Cordis 4 microkernel: per-argument approval, Docker or native sandboxing, MCP aggregation, and leak guardrails. Language JavaScript, License AGPL-3.0, 0 stars, last push 2026-12-17.</desc>
 <rect x="0.5" y="0.5" width="399" height="153" rx="8" fill="#FFFFFF" stroke="#E4E4E7"/>
 <g font-family="&quot;IBM Plex Sans&quot;, &quot;Microsoft YaHei UI&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans SC&quot;, sans-serif">
 <text x="22" y="35" font-size="16.5" font-weight="600" fill="#0C5CAB">LoomWard</text><text x="118.7" y="35" font-size="11" fill="#71717A">02 · Agent Control</text>
@@ -10,6 +10,6 @@
 <text x="35" y="131" font-size="11" font-weight="600" fill="#09090B">JavaScript</text>
 <clipPath id="bc"><rect x="106.3" y="119" width="107.4" height="16" rx="3"/></clipPath><g clip-path="url(#bc)"><rect x="106.3" y="119" width="49.0" height="16" fill="#E8EFF7"/><rect x="155.3" y="119" width="58.4" height="16" fill="#0C5CAB"/></g><text x="130.8" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#0C5CAB">License</text><text x="184.5" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#FFFFFF">AGPL-3.0</text>
 <text x="222.7" y="131" font-size="11" fill="#71717A"><tspan>★ </tspan><tspan fill="#09090B">0</tspan></text>
-<text x="253.0" y="131" font-size="11" fill="#71717A"><tspan>Updated </tspan><tspan fill="#09090B">2026-12-16</tspan></text>
+<text x="253.0" y="131" font-size="11" fill="#71717A"><tspan>Updated </tspan><tspan fill="#09090B">2026-12-17</tspan></text>
 </g>
 </svg>
