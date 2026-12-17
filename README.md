@@ -57,12 +57,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=cn&title_color=589FE4&text_color=D4D4D8&icon_color=38BDF8&bg_color=111114&border_color=2A2A2E&card_width=360">
-    <img alt="CyberNova 的 GitHub 统计卡片：Stars、Commits、PR 与贡献项目" src="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=cn&title_color=0C5CAB&text_color=3F3F46&icon_color=38BDF8&bg_color=FFFFFF&border_color=E4E4E7&card_width=360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=cn&title_color=589FE4&text_color=D4D4D8&icon_color=38BDF8&bg_color=111114&border_color=2A2A2E&card_width=360">
+    <img alt="CyberNova 的 GitHub 统计卡片：Stars、Commits、PR 与贡献项目" src="https://github-stats-extended.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=cn&title_color=0C5CAB&text_color=3F3F46&icon_color=38BDF8&bg_color=FFFFFF&border_color=E4E4E7&card_width=360">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=cn&title_color=589FE4&text_color=D4D4D8&bg_color=111114&border_color=2A2A2E&card_width=340">
-    <img alt="最常用语言卡片：TypeScript、JavaScript、Python、Rust、CSS、Shell" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=cn&title_color=0C5CAB&text_color=3F3F46&bg_color=FFFFFF&border_color=E4E4E7&card_width=340">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=cn&title_color=589FE4&text_color=D4D4D8&bg_color=111114&border_color=2A2A2E&card_width=340">
+    <img alt="最常用语言卡片：TypeScript、JavaScript、Python、Rust、CSS、Shell" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=cn&title_color=0C5CAB&text_color=3F3F46&bg_color=FFFFFF&border_color=E4E4E7&card_width=340">
   </picture>
 </p>
 
@@ -73,7 +73,7 @@
   </picture>
 </p>
 
-<sub>数据卡片由 <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a> 与 <a href="https://github.com/DenverCoder1/github-readme-streak-stats">github-readme-streak-stats</a> 实时生成。</sub>
+<sub>数据卡片由 <a href="https://github.com/stats-organization/github-stats-extended">github-stats-extended</a> 与 <a href="https://github.com/DenverCoder1/github-readme-streak-stats">github-readme-streak-stats</a> 实时生成。</sub>
 
 ## 技术经纬
 

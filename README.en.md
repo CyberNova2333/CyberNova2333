@@ -57,12 +57,12 @@ Most repositories state both what they can do and what they explicitly do not do
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=en&title_color=589FE4&text_color=D4D4D8&icon_color=38BDF8&bg_color=111114&border_color=2A2A2E&card_width=360">
-    <img alt="CyberNova's GitHub stats card: stars, commits, PRs, and contributed projects" src="https://github-readme-stats.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=en&title_color=0C5CAB&text_color=3F3F46&icon_color=38BDF8&bg_color=FFFFFF&border_color=E4E4E7&card_width=360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=en&title_color=589FE4&text_color=D4D4D8&icon_color=38BDF8&bg_color=111114&border_color=2A2A2E&card_width=360">
+    <img alt="CyberNova's GitHub stats card: stars, commits, PRs, and contributed projects" src="https://github-stats-extended.vercel.app/api?username=CyberNova2333&show_icons=true&hide_rank=true&hide=issues&locale=en&title_color=0C5CAB&text_color=3F3F46&icon_color=38BDF8&bg_color=FFFFFF&border_color=E4E4E7&card_width=360">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=en&title_color=589FE4&text_color=D4D4D8&bg_color=111114&border_color=2A2A2E&card_width=340">
-    <img alt="Most used languages card: TypeScript, JavaScript, Python, Rust, CSS, Shell" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=en&title_color=0C5CAB&text_color=3F3F46&bg_color=FFFFFF&border_color=E4E4E7&card_width=340">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=en&title_color=589FE4&text_color=D4D4D8&bg_color=111114&border_color=2A2A2E&card_width=340">
+    <img alt="Most used languages card: TypeScript, JavaScript, Python, Rust, CSS, Shell" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CyberNova2333&layout=compact&langs_count=6&locale=en&title_color=0C5CAB&text_color=3F3F46&bg_color=FFFFFF&border_color=E4E4E7&card_width=340">
   </picture>
 </p>
 
@@ -73,7 +73,7 @@ Most repositories state both what they can do and what they explicitly do not do
   </picture>
 </p>
 
-<sub>Data cards are generated live by <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a> and <a href="https://github.com/DenverCoder1/github-readme-streak-stats">github-readme-streak-stats</a>.</sub>
+<sub>Data cards are generated live by <a href="https://github.com/stats-organization/github-stats-extended">github-stats-extended</a> and <a href="https://github.com/DenverCoder1/github-readme-streak-stats">github-readme-streak-stats</a>.</sub>
 
 ## Technology Draft
 
