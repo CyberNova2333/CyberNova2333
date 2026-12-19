@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 154" width="400" height="154" role="img" aria-labelledby="t d">
 <title id="t">FrameFlow</title>
-<desc id="d">FrameFlow（04 · 图形运行时）：面向浏览器与网页模拟器（如 PVSSPW、PPSSPW）的帧流工作流套件（含 GameFI 光流插帧与 GameSR 2× 超分），提供训练、蒸馏、导出与零依赖 WebGPU/WebGL2 双后端运行时。 语言 JavaScript，License AGPL-3.0，0 stars，最近提交 2026-12-16。</desc>
+<desc id="d">FrameFlow（04 · 图形运行时）：面向浏览器与网页模拟器（如 PVSSPW、PPSSPW）的帧流工作流套件（含 GameFI 光流插帧与 GameSR 2× 超分），提供训练、蒸馏、导出与零依赖 WebGPU/WebGL2 双后端运行时。 语言 JavaScript，License AGPL-3.0，0 stars，最近提交 2026-12-19。</desc>
 <rect x="0.5" y="0.5" width="399" height="153" rx="8" fill="#111114" stroke="#2A2A2E"/>
 <g font-family="&quot;IBM Plex Sans&quot;, &quot;Microsoft YaHei UI&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans SC&quot;, sans-serif">
 <text x="22" y="35" font-size="16.5" font-weight="600" fill="#589FE4">FrameFlow</text><text x="125.2" y="35" font-size="11" fill="#A1A1AA">04 · 图形运行时</text>
@@ -10,6 +10,6 @@
 <text x="35" y="131" font-size="11" font-weight="600" fill="#FAFAFA">JavaScript</text>
 <clipPath id="bc"><rect x="106.3" y="119" width="107.4" height="16" rx="3"/></clipPath><g clip-path="url(#bc)"><rect x="106.3" y="119" width="49.0" height="16" fill="#1B2531"/><rect x="155.3" y="119" width="58.4" height="16" fill="#589FE4"/></g><text x="130.8" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#7FBCF0">License</text><text x="184.5" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#09090B">AGPL-3.0</text>
 <text x="222.7" y="131" font-size="11" fill="#A1A1AA"><tspan>★ </tspan><tspan fill="#FAFAFA">0</tspan></text>
-<text x="253.0" y="131" font-size="11" fill="#A1A1AA"><tspan>更新 </tspan><tspan fill="#FAFAFA">2026-12-16</tspan></text>
+<text x="253.0" y="131" font-size="11" fill="#A1A1AA"><tspan>更新 </tspan><tspan fill="#FAFAFA">2026-12-19</tspan></text>
 </g>
 </svg>
