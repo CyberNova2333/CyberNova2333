@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": "CyberNova2333/CyberNova2333",
+  "visibility": "public",
+  "category": "profile",
+  "description": "双语个人 GitHub 主页：自绘明暗 SVG 头图与项目卡片、动态 GitHub 数据与贡献蛇，由 GitHub Actions 与 Cloudflare Worker 定时刷新。",
+  "topics": [
+    "bilingual",
+    "cloudflare-workers",
+    "cron",
+    "github-actions",
+    "github-profile",
+    "profile-readme",
+    "python",
+    "svg"
+  ],
+  "homepage": null,
+  "license": "Other",
+  "readme": {
+    "primary": "zh-CN",
+    "languages": [
+      "zh-CN",
+      "en"
+    ]
+  },
+  "docsSite": null,
+  "workflows": {
+    "ci": ".github/workflows/update-cards.yml",
+    "docsPages": null
+  }
+}
