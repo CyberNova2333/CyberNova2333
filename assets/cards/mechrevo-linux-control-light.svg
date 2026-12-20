@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 154" width="400" height="154" role="img" aria-labelledby="t d">
 <title id="t">mechrevo-linux-control</title>
-<desc id="d">mechrevo-linux-control（06 · 硬件控制）：面向机械革命耀世系列的 Linux 硬件控制套件：Tauri 2 + Vue 3 桌面控制台、Rust CLI 与系统服务，涵盖灯效、蓝牙水冷、EC 功耗与风扇调校及 NVIDIA 休眠修复。 语言 Rust，License Apache-2.0，1 stars，最近提交 2026-12-19。</desc>
+<desc id="d">mechrevo-linux-control（06 · 硬件控制）：面向机械革命耀世系列的 Linux 硬件控制套件：Tauri 2 + Vue 3 桌面控制台、Rust CLI 与系统服务，涵盖灯效、蓝牙水冷、EC 功耗与风扇调校及 NVIDIA 休眠修复。 语言 Rust，License Apache-2.0，1 stars，最近提交 2026-12-20。</desc>
 <rect x="0.5" y="0.5" width="399" height="153" rx="8" fill="#FFFFFF" stroke="#E4E4E7"/>
 <g font-family="&quot;IBM Plex Sans&quot;, &quot;Microsoft YaHei UI&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Noto Sans SC&quot;, sans-serif">
 <text x="22" y="35" font-size="16.5" font-weight="600" fill="#0C5CAB">mechrevo-linux-control</text><text x="232.2" y="35" font-size="11" fill="#71717A">06 · 硬件控制</text>
@@ -10,6 +10,6 @@
 <text x="35" y="131" font-size="11" font-weight="600" fill="#09090B">Rust</text>
 <clipPath id="bc"><rect x="70.3" y="119" width="116.1" height="16" rx="3"/></clipPath><g clip-path="url(#bc)"><rect x="70.3" y="119" width="49.0" height="16" fill="#E8EFF7"/><rect x="119.2" y="119" width="67.1" height="16" fill="#0C5CAB"/></g><text x="94.8" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#0C5CAB">License</text><text x="152.8" y="130.4" font-size="9.5" font-weight="600" text-anchor="middle" fill="#FFFFFF">Apache-2.0</text>
 <text x="195.4" y="131" font-size="11" fill="#71717A"><tspan>★ </tspan><tspan fill="#09090B">1</tspan></text>
-<text x="225.7" y="131" font-size="11" fill="#71717A"><tspan>更新 </tspan><tspan fill="#09090B">2026-12-19</tspan></text>
+<text x="225.7" y="131" font-size="11" fill="#71717A"><tspan>更新 </tspan><tspan fill="#09090B">2026-12-20</tspan></text>
 </g>
 </svg>
