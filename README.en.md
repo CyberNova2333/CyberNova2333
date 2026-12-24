@@ -22,6 +22,9 @@
   </picture>
 </p>
 
+> [!NOTE]
+> Due to limited personal capacity, related projects are temporarily paused for maintenance.
+
 ## Focus
 
 - **Agent & LLM infrastructure**: per-argument local approval for tool calls, multi-protocol model forwarding, content moderation gateways.
