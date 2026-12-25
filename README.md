@@ -22,9 +22,6 @@
   </picture>
 </p>
 
-> [!NOTE]
-> 因本人精力有限，相关项目暂时暂停维护。
-
 ## 关注方向
 
 - **Agent 与 LLM 基础设施**：工具调用的本机逐参审批、多协议模型转发、内容审查网关。
@@ -43,11 +40,23 @@
 </p>
 
 <p align="center">
+  <sub>⏸ 暂停维护：LoomWard —— 因本人精力有限，相关项目暂时暂停维护。</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/CyberNova2333/cloudforge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cloudforge-dark.svg"><img alt="CloudForge（03 · 边缘自托管）：跑在自己 Cloudflare 账户里的单租户 Git 托管服务，包含 Git HTTPS/LFS 仓库、堆叠 PR、容器 CI 与 AI 辅助代码审查" src="./assets/cards/cloudforge-light.svg"></picture></a>&emsp;<a href="https://github.com/CyberNova2333/frameflow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/frameflow-dark.svg"><img alt="FrameFlow（04 · 图形运行时）：面向浏览器的帧流工作流套件，含 GameFI 光流插帧与 GameSR 2× 超分，提供 WebGPU / WebGL2 双后端运行时" src="./assets/cards/frameflow-light.svg"></picture></a>
 </p>
 
 <p align="center">
+  <sub>⏸ 暂停维护：CloudForge、FrameFlow —— 因本人精力有限，相关项目暂时暂停维护。</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/CyberNova2333/anabranch-core"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/anabranch-core-dark.svg"><img alt="Anabranch Core（05 · 下载基础库）：面向 Java 8 与 Android minSdk 21 的零第三方依赖多源分块下载库，支持镜像换源、断点续传与逐块校验" src="./assets/cards/anabranch-core-light.svg"></picture></a>&emsp;<a href="https://github.com/CyberNova2333/mechrevo-linux-control"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mechrevo-linux-control-dark.svg"><img alt="mechrevo-linux-control（06 · 硬件控制）：面向机械革命耀世系列的 Linux 硬件控制套件，Tauri 2 + Vue 3 桌面控制台、Rust CLI 与系统服务" src="./assets/cards/mechrevo-linux-control-light.svg"></picture></a>
+</p>
+
+<p align="center">
+  <sub>⏸ 暂停维护：Anabranch Core、mechrevo-linux-control —— 因本人精力有限，相关项目暂时暂停维护。</sub>
 </p>
 
 <p align="center">
@@ -105,7 +114,7 @@
 
 **Agent 与 LLM**
 
-- [modelbridge](https://github.com/CyberNova2333/modelbridge)：统一转发与转换 OpenAI、Anthropic、Gemini 等接口的 LLM 网关，可部署在 Cloudflare、EdgeOne 或 ESA；由 [WorkersAI2API](https://github.com/cmliussss2024/WorkersAI2API) 演进而来。
+- [modelbridge](https://github.com/CyberNova2333/modelbridge)：统一转发与转换 OpenAI、Anthropic、Gemini 等接口的 LLM 网关，可部署在 Cloudflare、EdgeOne 或 ESA；由 [WorkersAI2API](https://github.com/cmliussss2024/WorkersAI2API) 演进而来。**⏸ 暂停维护**：因本人精力有限，相关项目暂时暂停维护。
 - [aegiscore](https://github.com/CyberNova2333/aegiscore)：基于 Cordis 的 LLM 内容审查网关，提供独立审查 API、OpenAI 兼容文本代理与流式扣留，规则与模型以进程外 Python 插件接入。
 
 **Weftale 生态**
@@ -115,19 +124,19 @@
 
 **浏览器端阅读与模拟**
 
-- [pagehaven](https://github.com/CyberNova2333/pagehaven)：纯静态部署的漫画书库与阅读器，用 SQLite Wasm 在浏览器里搜索台词并定位页码。
-- [ppsspw](https://github.com/CyberNova2333/ppsspw)：基于 PPSSPP WebAssembly 的浏览器 PSP 模拟器，提供有界缓存的按需读取、触控与存档管理。
-- [pvsspw](https://github.com/CyberNova2333/pvsspw)：浏览器 PS Vita 模拟器与对测工作台，运行前做浏览器能力探测。
+- [pagehaven](https://github.com/CyberNova2333/pagehaven)：纯静态部署的漫画书库与阅读器，用 SQLite Wasm 在浏览器里搜索台词并定位页码。**⏸ 暂停维护**：因本人精力有限，相关项目暂时暂停维护。
+- [ppsspw](https://github.com/CyberNova2333/ppsspw)：基于 PPSSPP WebAssembly 的浏览器 PSP 模拟器，提供有界缓存的按需读取、触控与存档管理。**⏸ 暂停维护**：因本人精力有限，相关项目暂时暂停维护。
+- [pvsspw](https://github.com/CyberNova2333/pvsspw)：浏览器 PS Vita 模拟器与对测工作台，运行前做浏览器能力探测。**⏸ 暂停维护**：因本人精力有限，相关项目暂时暂停维护。
 
 **Android 与系统**
 
-- [swipereaper](https://github.com/CyberNova2333/swipereaper)：面向 Magisk / KernelSU / APatch 的模块，在最近任务里划掉应用后由 Rust 守护进程将其停止，带前台、音频与核心组件保护和本机 WebUI。
-- [mumu-resukisu](https://github.com/CyberNova2333/mumu-resukisu)：针对特定版本 MuMu Android 15 x86_64 模拟器的 ReSukiSU 镜像组装与单实例安装脚本，写入前核对原始镜像指纹并保留备份以便回退。
+- [swipereaper](https://github.com/CyberNova2333/swipereaper)：面向 Magisk / KernelSU / APatch 的模块，在最近任务里划掉应用后由 Rust 守护进程将其停止，带前台、音频与核心组件保护和本机 WebUI。**⏸ 暂停维护**：因本人精力有限，相关项目暂时暂停维护。
+- [mumu-resukisu](https://github.com/CyberNova2333/mumu-resukisu)：针对特定版本 MuMu Android 15 x86_64 模拟器的 ReSukiSU 镜像组装与单实例安装脚本，写入前核对原始镜像指纹并保留备份以便回退。**⏸ 暂停维护**：因本人精力有限，相关项目暂时暂停维护。
 
 **文档与工具**
 
 - [cybernova-docs](https://github.com/CyberNova2333/cybernova-docs)：按白名单聚合各项目已编译文档快照的静态入口，也就是 docs.cbnv.me 的来源。
-- [astrbot-resource-monitor](https://github.com/CyberNova2333/astrbot-resource-monitor)：只读检查资源下载线路的 AstrBot 插件，核对 HTTP Range、MD5 与 TLS，并按确认窗口与去重规则发送通知。
+- [astrbot-resource-monitor](https://github.com/CyberNova2333/astrbot-resource-monitor)：只读检查资源下载线路的 AstrBot 插件，核对 HTTP Range、MD5 与 TLS，并按确认窗口与去重规则发送通知。**⏸ 暂停维护**：因本人精力有限，相关项目暂时暂停维护。
 
 </details>
 

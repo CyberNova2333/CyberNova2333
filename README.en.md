@@ -22,9 +22,6 @@
   </picture>
 </p>
 
-> [!NOTE]
-> Due to limited personal capacity, related projects are temporarily paused for maintenance.
-
 ## Focus
 
 - **Agent & LLM infrastructure**: per-argument local approval for tool calls, multi-protocol model forwarding, content moderation gateways.
@@ -43,11 +40,23 @@ Most repositories state both what they can do and what they explicitly do not do
 </p>
 
 <p align="center">
+  <sub>⏸ Paused: LoomWard — Due to limited personal capacity, related projects are temporarily paused for maintenance.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/CyberNova2333/cloudforge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/cloudforge-en-dark.svg"><img alt="CloudForge (03 · Edge Self-Hosting): single-tenant self-hosted Git and AI code-review platform inside your Cloudflare account, with HTTPS/LFS repos, stacked PRs, and container CI" src="./assets/cards/cloudforge-en-light.svg"></picture></a>&emsp;<a href="https://github.com/CyberNova2333/frameflow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/frameflow-en-dark.svg"><img alt="FrameFlow (04 · Graphics Runtime): browser frame pipeline suite with GameFI optical-flow interpolation and GameSR 2× upscaling, from PyTorch training to a WebGPU / WebGL2 runtime" src="./assets/cards/frameflow-en-light.svg"></picture></a>
 </p>
 
 <p align="center">
+  <sub>⏸ Paused: CloudForge, FrameFlow — Due to limited personal capacity, related projects are temporarily paused for maintenance.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/CyberNova2333/anabranch-core"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/anabranch-core-en-dark.svg"><img alt="Anabranch Core (05 · Download Library): zero-dependency multi-source chunked download library for Java 8 / Android minSdk 21 with mirror switching, resumable transfers, and chunk verification" src="./assets/cards/anabranch-core-en-light.svg"></picture></a>&emsp;<a href="https://github.com/CyberNova2333/mechrevo-linux-control"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mechrevo-linux-control-en-dark.svg"><img alt="mechrevo-linux-control (06 · Hardware Control): Linux hardware control suite for Mechrevo Yaoshi laptops with a Tauri 2 + Vue 3 console, Rust CLI, and system services" src="./assets/cards/mechrevo-linux-control-en-light.svg"></picture></a>
+</p>
+
+<p align="center">
+  <sub>⏸ Paused: Anabranch Core, mechrevo-linux-control — Due to limited personal capacity, related projects are temporarily paused for maintenance.</sub>
 </p>
 
 <p align="center">
@@ -105,7 +114,7 @@ Like a weaving draft: vertical warps are programming languages, horizontal wefts
 
 **Agent & LLM**
 
-- [modelbridge](https://github.com/CyberNova2333/modelbridge): LLM gateway that forwards and converts OpenAI, Anthropic, Gemini and other APIs; deployable on Cloudflare, EdgeOne, or ESA; evolved from [WorkersAI2API](https://github.com/cmliussss2024/WorkersAI2API).
+- [modelbridge](https://github.com/CyberNova2333/modelbridge): LLM gateway that forwards and converts OpenAI, Anthropic, Gemini and other APIs; deployable on Cloudflare, EdgeOne, or ESA; evolved from [WorkersAI2API](https://github.com/cmliussss2024/WorkersAI2API). **⏸ Paused**: Due to limited personal capacity, related projects are temporarily paused for maintenance.
 - [aegiscore](https://github.com/CyberNova2333/aegiscore): Cordis-based LLM content moderation gateway with a standalone review API, OpenAI-compatible text proxy, streaming holdback, and out-of-process Python rule and model plugins.
 
 **Weftale Ecosystem**
@@ -115,19 +124,19 @@ Like a weaving draft: vertical warps are programming languages, horizontal wefts
 
 **Browser Reading & Emulation**
 
-- [pagehaven](https://github.com/CyberNova2333/pagehaven): statically deployed manga library and reader with SQLite Wasm full-text search for dialogue and page lookup.
-- [ppsspw](https://github.com/CyberNova2333/ppsspw): browser PSP emulator built on PPSSPP WebAssembly with bounded on-demand ISO caching, touch controls, and save management.
-- [pvsspw](https://github.com/CyberNova2333/pvsspw): browser PS Vita emulator and cross-testing workbench with a browser capability probe before running.
+- [pagehaven](https://github.com/CyberNova2333/pagehaven): statically deployed manga library and reader with SQLite Wasm full-text search for dialogue and page lookup. **⏸ Paused**: Due to limited personal capacity, related projects are temporarily paused for maintenance.
+- [ppsspw](https://github.com/CyberNova2333/ppsspw): browser PSP emulator built on PPSSPP WebAssembly with bounded on-demand ISO caching, touch controls, and save management. **⏸ Paused**: Due to limited personal capacity, related projects are temporarily paused for maintenance.
+- [pvsspw](https://github.com/CyberNova2333/pvsspw): browser PS Vita emulator and cross-testing workbench with a browser capability probe before running. **⏸ Paused**: Due to limited personal capacity, related projects are temporarily paused for maintenance.
 
 **Android & Systems**
 
-- [swipereaper](https://github.com/CyberNova2333/swipereaper): Magisk / KernelSU / APatch module that stops an app after it is swiped from recents via a Rust daemon, with foreground, audio, and core-component protection plus a local WebUI.
-- [mumu-resukisu](https://github.com/CyberNova2333/mumu-resukisu): ReSukiSU image assembly and single-instance install scripts for a specific MuMu Android 15 x86_64 emulator build, verifying original image fingerprints and keeping backups for rollback.
+- [swipereaper](https://github.com/CyberNova2333/swipereaper): Magisk / KernelSU / APatch module that stops an app after it is swiped from recents via a Rust daemon, with foreground, audio, and core-component protection plus a local WebUI. **⏸ Paused**: Due to limited personal capacity, related projects are temporarily paused for maintenance.
+- [mumu-resukisu](https://github.com/CyberNova2333/mumu-resukisu): ReSukiSU image assembly and single-instance install scripts for a specific MuMu Android 15 x86_64 emulator build, verifying original image fingerprints and keeping backups for rollback. **⏸ Paused**: Due to limited personal capacity, related projects are temporarily paused for maintenance.
 
 **Docs & Tools**
 
 - [cybernova-docs](https://github.com/CyberNova2333/cybernova-docs): whitelisted static aggregator of compiled documentation snapshots — the source of docs.cbnv.me.
-- [astrbot-resource-monitor](https://github.com/CyberNova2333/astrbot-resource-monitor): read-only AstrBot plugin that checks download mirrors via HTTP Range, MD5, and TLS, then notifies by confirmation window and deduplication rules.
+- [astrbot-resource-monitor](https://github.com/CyberNova2333/astrbot-resource-monitor): read-only AstrBot plugin that checks download mirrors via HTTP Range, MD5, and TLS, then notifies by confirmation window and deduplication rules. **⏸ Paused**: Due to limited personal capacity, related projects are temporarily paused for maintenance.
 
 </details>
 
