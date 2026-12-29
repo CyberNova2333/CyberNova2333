@@ -110,7 +110,7 @@ Like a weaving draft: vertical warps are programming languages, horizontal wefts
 ## More Public Repositories
 
 <details>
-<summary>11 more self-maintained public repositories, grouped by area</summary>
+<summary>12 more self-maintained public repositories, grouped by area</summary>
 
 **Agent & LLM**
 
@@ -136,6 +136,7 @@ Like a weaving draft: vertical warps are programming languages, horizontal wefts
 **Docs & Tools**
 
 - [cybernova-docs](https://github.com/CyberNova2333/cybernova-docs): whitelisted static aggregator of compiled documentation snapshots — the source of docs.cbnv.me.
+- [embedded-anti-claude-script](https://github.com/CyberNova2333/embedded-anti-claude-script): zero-dependency embeddable browser guard against Anthropic/Claude (Nginx-style 403), self-hosted IP/ASN probe Worker, and `CLAUDE.md` policy sync CLI ([Docs](https://docs.cbnv.me/embedded-anti-claude-script/en/)).
 - [astrbot-resource-monitor](https://github.com/CyberNova2333/astrbot-resource-monitor): read-only AstrBot plugin that checks download mirrors via HTTP Range, MD5, and TLS, then notifies by confirmation window and deduplication rules. **⏸ Paused**: Due to limited personal capacity, related projects are temporarily paused for maintenance.
 
 </details>

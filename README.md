@@ -110,7 +110,7 @@
 ## 其余公开项目
 
 <details>
-<summary>另外 11 个自建公开仓库，按方向分组</summary>
+<summary>另外 12 个自建公开仓库，按方向分组</summary>
 
 **Agent 与 LLM**
 
@@ -136,6 +136,7 @@
 **文档与工具**
 
 - [cybernova-docs](https://github.com/CyberNova2333/cybernova-docs)：按白名单聚合各项目已编译文档快照的静态入口，也就是 docs.cbnv.me 的来源。
+- [embedded-anti-claude-script](https://github.com/CyberNova2333/embedded-anti-claude-script)：零依赖浏览器端防 Anthropic/Claude 嵌入式拦截脚本（Nginx 风格 403）、自托管 IP/ASN 探针 Worker 与 `CLAUDE.md` 反模型训练策略同步工具（[文档](https://docs.cbnv.me/embedded-anti-claude-script/)）。
 - [astrbot-resource-monitor](https://github.com/CyberNova2333/astrbot-resource-monitor)：只读检查资源下载线路的 AstrBot 插件，核对 HTTP Range、MD5 与 TLS，并按确认窗口与去重规则发送通知。**⏸ 暂停维护**：因本人精力有限，相关项目暂时暂停维护。
 
 </details>
